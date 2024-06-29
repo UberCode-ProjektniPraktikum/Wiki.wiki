@@ -1,14 +1,14 @@
-DSL (Domain Specific Language), se nahaja v repozatoriju [DSL](https://github.com/UberCode-ProjektniPraktikum/DSL)
+# DSL (Domain Specific Language), se nahaja v repozatoriju [DSL](https://github.com/UberCode-ProjektniPraktikum/DSL)
 
-# Deterministični Končni Avtomat (DFA) v Kotlinu
+## Deterministični Končni Avtomat (DFA) v Kotlinu
 
 Datoteka `Automaton.kt` je osrednja komponenta tega projekta.
 
-## Pregled
+### Pregled
 
 DFA je definiran z množico stanj, abecedo, začetnim stanjem in množico končnih stanj. Stanja in abeceda v tej datoteki so predstavljeni kot obsegi števil.
 
-### Glavne Komponente
+#### Glavne Komponente
 
 1. **Definicija Stanj in Abecede**: Stanja in abeceda DFA so definirani kot obsegi števil.
 2. **Prehodna Funkcija**: Prehodna funkcija je implementirana kot dvodimenzionalno polje, ki mapira vsako stanje in vhodni simbol na naslednje stanje.
@@ -16,7 +16,7 @@ DFA je definiran z množico stanj, abecedo, začetnim stanjem in množico končn
 4. **Inicializacijski Blok**: Ta blok kode določa prehode med stanji in dodeljuje simbole za vsako stanje. Vključuje prehode za različne vrste simbolov, kot so REAL, VARIABLE, PLUS, MINUS, TIMES, DIVIDES, INTEGER_DIVIDES, POW, LEFT_PAREN, RIGHT_PAREN, SKIP, ASSIGN, TERM, TO, BEGIN, END, EOF, DEFINE, CONSTRUCT_START, CONSTRUCT_END, HIGHWAY, FOR, WIDTH, DIVIDER, FREEWAY, CITY, ROAD, ONE_WAY, CURVE, BLIND, BUILDING, TOP_LEFT, TOP_RIGHT, BOTTOM_LEFT, BOTTOM_RIGHT, CROSSING, BRIDGE, RIVER, RIVER_FLOW, INTERSECTION, ROUNDABOUT, CENTER, RADIUS.
 5. **Pomožne Funkcije**: Te funkcije so uporabljene za nastavitev prehodov in simbolov za določena stanja. Vključujejo `setTransition`, `setSymbol`, `multiTransitionForCharacter`, in `multiTransitionForNumber`.
 
-### Pomožne Funkcije
+#### Pomožne Funkcije
 
 Te funkcije pomagajo pri nastavitvi DFA:
 
@@ -25,23 +25,23 @@ Te funkcije pomagajo pri nastavitvi DFA:
 - **`multiTransitionForCharacter`**: Nastavi prehode za obseg vhodnih znakov.
 - **`multiTransitionForNumber`**: Nastavi prehode za obseg številskih vhodov.
 
-## Uporaba
+### Uporaba
 
 Za uporabo DFA ustvarite instanco razreda `Automaton` in jo inicializirajte z ustreznimi stanjami in prehodi. Uporabite pomožne funkcije za določitev prehodov in simbolov za vsako stanje. DFA lahko nato obdela vhodne simbole in določi rezultatno stanje in simbol.
 
-## Zaključek
+### Zaključek
 
 Datoteka `Automaton.kt` zagotavlja celovito implementacijo DFA v Kotlinu. Z definiranjem stanj, prehodov in simbolov, ta DFA lahko obdeluje različne vhode in določi ustrezne akcije na podlagi prehodov stanj. Pomožne funkcije poenostavijo nastavitev in konfiguracijo DFA, kar omogoča enostavno razširitev in prilagoditev po potrebi.
 
-# Parser v Kotlinu
+## Parser v Kotlinu
 
 Ta projekt vsebuje implementacijo parserja `Parser.kt`, ki analizira tokene, ki jih generira avtomat, in gradi abstraktno sintaktično drevo (AST).
 
-## Pregled
+### Pregled
 
 Parser je odgovoren za analizo tokov vhodnih simbolov in gradnjo ustrezne strukture AST, ki predstavlja sintaktično strukturo vhodnega jezika.
 
-### Glavne Komponente
+#### Glavne Komponente
 
 1. **Razred Parser**: Ta razred je glavni del datoteke. Vsebuje metode za analizo različnih delov sintakse jezika, kot so izrazi, stavki in konstrukti.
 2. **Metoda `parserStart`**: Ta metoda začne proces parsiranja. Preverja, ali je prvi simbol `CITY` in nato kliče metode za parsiranje ostalih delov sintakse.
@@ -49,17 +49,17 @@ Parser je odgovoren za analizo tokov vhodnih simbolov in gradnjo ustrezne strukt
 4. **Metode za parsiranje izrazov**: Te metode vključujejo `calculation`, `additiveHyphen`, `multiplicative`, `multiplicativeHyphen`, `exponential`, `exponentialHyphen`, `unary` in `primary`. Te metode parsirajo izraze v jeziku in gradijo ustrezne dele AST.
 5. **Pomožne metode**: Te metode vključujejo `isSameSymbol`, `isSameToken`, `getCoordinates` in druge. Te metode so uporabljene za preverjanje simbolov in lexemov ter za pridobivanje koordinat za konstrukte.
 
-## Komponente
+### Komponente
 
-### Razred Parser
+#### Razred Parser
 
 Razred `Parser` vsebuje glavno logiko za analizo sintakse jezika. Metode v tem razredu analizirajo različne dele sintakse, kot so izrazi, stavki in konstrukti, ter gradijo ustrezne dele AST.
 
-### Metoda parserStart
+#### Metoda parserStart
 
 Metoda `parserStart` začne proces parsiranja. Preveri, ali je prvi simbol `CITY`, in nato pokliče ustrezne metode za parsiranje preostalih delov sintakse.
 
-### Metode za parsiranje konstruktov
+#### Metode za parsiranje konstruktov
 
 Te metode parsirajo posamezne konstrukte v jeziku in gradijo ustrezne dele AST:
 
@@ -75,7 +75,7 @@ Te metode parsirajo posamezne konstrukte v jeziku in gradijo ustrezne dele AST:
 - **`intersection`**
 - **`bridge`**
 
-### Metode za parsiranje izrazov
+#### Metode za parsiranje izrazov
 
 Te metode parsirajo izraze v jeziku in gradijo ustrezne dele AST:
 
@@ -88,7 +88,7 @@ Te metode parsirajo izraze v jeziku in gradijo ustrezne dele AST:
 - **`unary`**
 - **`primary`**
 
-### Pomožne metode
+#### Pomožne metode
 
 Te metode so uporabljene za preverjanje simbolov in lexemov ter za pridobivanje koordinat za konstrukte:
 
@@ -96,40 +96,40 @@ Te metode so uporabljene za preverjanje simbolov in lexemov ter za pridobivanje 
 - **`isSameToken`**
 - **`getCoordinates`**
 
-## Zaključek
+### Zaključek
 
 Datoteka `Parser.kt` je ključni del projekta, saj implementira logiko parsiranja, ki je uporabljena za analizo in obdelavo vhodnih podatkov. S kombinacijo metod za parsiranje konstruktov in izrazov ter pomožnih metod, parser gradi abstraktno sintaktično drevo (AST), ki predstavlja strukturo vhodnega jezika.
 
-# Scanner v Kotlinu
+## Scanner v Kotlinu
 
 Ta projekt vsebuje implementacijo razreda Scanner (`Scanner.kt`), ki uporablja deterministični končni avtomat (DFA) za generiranje tokov simbolov iz vhodnega toka.
 
-## Pregled
+### Pregled
 
 Scanner je odgovoren za pretvorbo vhodnega toka v tok simbolov, ki jih lahko analizira parser. Uporablja DFA za določanje simbolov, ki ustrezajo vhodnemu toku.
 
-### Glavne Komponente
+#### Glavne Komponente
 
 1. **Razred Scanner**: Ta razred je glavni del datoteke. Vsebuje metode za generiranje tokov simbolov iz vhodnega toka.
 2. **Metoda `getToken`**: Ta metoda generira naslednji simbol iz vhodnega toka. Uporablja DFA za določanje, kateri simbol ustreza naslednjemu delu vhodnega toka.
 3. **Metoda `getAllTokens`**: Ta metoda generira vse simbole iz vhodnega toka. Kliče `getToken` v zanki, dokler ne doseže konca vhodnega toka.
 4. **Zasebne spremenljivke**: Te spremenljivke vključujejo `automaton`, ki je instanca DFA, in `stream`, ki je vhodni tok, iz katerega se generirajo simboli.
 
-## Komponente
+### Komponente
 
-### Razred Scanner
+#### Razred Scanner
 
 Razred `Scanner` je osrednji del datoteke in vsebuje glavno logiko za generiranje tokov simbolov iz vhodnega toka. Ta razred uporablja DFA za identifikacijo in generiranje simbolov.
 
-### Metoda getToken
+#### Metoda getToken
 
 Metoda `getToken` generira naslednji simbol iz vhodnega toka. Uporablja DFA za določanje, kateri simbol ustreza naslednjemu delu vhodnega toka. To je ključna metoda za pretvorbo vhodnega toka v posamezne simbole.
 
-### Metoda getAllTokens
+#### Metoda getAllTokens
 
 Metoda `getAllTokens` generira vse simbole iz vhodnega toka. Kliče `getToken` v zanki, dokler ne doseže konca vhodnega toka. Ta metoda zagotavlja celoten tok simbolov, ki jih parser potrebuje za nadaljnjo analizo.
 
-## Zaključek
+### Zaključek
 
 Datoteka `Scanner.kt` je ključni del projekta, saj implementira logiko za generiranje tokov simbolov, ki so nato analizirani in obdelani v drugih delih projekta. S kombinacijo metod za generiranje posameznih simbolov in celotnega toka simbolov ter uporabo DFA, scanner zagotavlja natančno in učinkovito pretvorbo vhodnega toka v simbole.
 
