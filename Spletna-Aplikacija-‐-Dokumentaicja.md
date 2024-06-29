@@ -31,27 +31,25 @@ React omogoča dinamično interakcijo z uporabnikom in posodabljanje vsebine bre
 
 ## Front End
 
-#### AddBranchOffice.js:
+### AddBranchOffice.js:
 
-AddBranchOffice je komponenta v Reactu, ki omogoča uporabniku, da doda novo podružnico v aplikacijo. Komponenta je oblikovana kot obrazec, ki sprejme različne podatke o podružnici, vključno z imenom, lokacijo, telefonsko številko, prodajalcem, naslovom, delovnim časom in datumi, ko je podružnica zaprta.
-Podrobnosti o posameznih poljih: 
- 
-name: Ime podružnice.
+#### Description
+The **AddBranchOffice** component in React allows users to add a new branch office to the application. It is designed as a form that collects various details about the branch office.
 
-locationType: Tip lokacije, privzeto nastavljeno na 'Point'.
+#### Form Fields
+- **Name**: Name of the branch.
+- **Location Type**: Type of location (default set to 'Point').
+- **Latitude and Longitude**: Coordinates of the branch location.
+- **Phone Number**: Phone number of the branch.
+- **Seller**: Salesperson associated with this branch.
+- **Address**: Address of the branch.
+- **Working Hours**: Operating hours of the branch for each day of the week.
+- **Closed Dates**: Dates when the branch is closed.
 
-latitude in longitude: Koordinate lokacije podružnice.
+#### Submission
+When the user completes and submits the form:
+- The data about the new branch office is sent to the server via an HTTP POST request.
+- Upon successful submission, the form resets, and the user is presented with a notification confirming the successful addition of the branch office.
 
-phoneNumber: Telefonska številka podružnice.
-
-seller: Prodajalec, ki je povezan s to podružnico.
-
-address: Naslov podružnice.
-
-workingHours: Delovni čas podružnice za vsak dan v tednu.
-
-closedDates: Datumi, ko je podružnica zaprta.
-
-Ko uporabnik izpolni obrazec in ga pošlje, se podatki o novi podružnici pošljejo na strežnik preko HTTP zahteve POST. Če je zahteva uspešna, se obrazec ponastavi in uporabniku se prikaže obvestilo o uspešnem shranjevanju podružnice.
 
 
