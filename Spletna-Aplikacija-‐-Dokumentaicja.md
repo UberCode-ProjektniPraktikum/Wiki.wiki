@@ -33,23 +33,21 @@ React omogoča dinamično interakcijo z uporabnikom in posodabljanje vsebine bre
 
 ### AddBranchOffice.js:
 
-#### Description
-The **AddBranchOffice** component in React allows users to add a new branch office to the application. It is designed as a form that collects various details about the branch office.
+#### Opis
+Komponenta **Dodajanje Podružnice** v React-u omogoča uporabnikom, da dodajo novo podružnico v aplikacijo. Oblikovana je kot obrazec, ki zbira različne podrobnosti o podružnici.
 
-#### Form Fields
-- **Name**: Name of the branch.
-- **Location Type**: Type of location (default set to 'Point').
-- **Latitude and Longitude**: Coordinates of the branch location.
-- **Phone Number**: Phone number of the branch.
-- **Seller**: Salesperson associated with this branch.
-- **Address**: Address of the branch.
-- **Working Hours**: Operating hours of the branch for each day of the week.
-- **Closed Dates**: Dates when the branch is closed.
+#### Polja Obrazca
+- **Ime**: Ime podružnice.
+- **Tip Lokacije**: Vrsta lokacije (privzeto nastavljeno na 'Point').
+- **Zemljepisna Širina in Dolžina**: Koordinate lokacije podružnice.
+- **Telefonska Številka**: Telefonska številka podružnice.
+- **Prodajalec**: Prodajalec, povezan s to podružnico.
+- **Naslov**: Naslov podružnice.
+- **Delovni Čas**: Delovni čas podružnice za vsak dan v tednu.
+- **Zaprte Datumi**: Datumi, ko je podružnica zaprta.
 
-#### Submission
-When the user completes and submits the form:
-- The data about the new branch office is sent to the server via an HTTP POST request.
-- Upon successful submission, the form resets, and the user is presented with a notification confirming the successful addition of the branch office.
-
-
+#### Oddaja Obrazca
+Ko uporabnik izpolni in pošlje obrazec:
+- Podatki o novi podružnici se pošljejo na strežnik preko HTTP zahteve POST.
+- Ob uspešnem oddajanju se obrazec ponastavi in uporabniku se prikaže obvestilo o uspešnem dodajanju podružnice.
 
