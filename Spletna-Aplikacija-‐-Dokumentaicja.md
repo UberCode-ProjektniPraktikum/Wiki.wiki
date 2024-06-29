@@ -15,9 +15,6 @@ Controllers (Kontrolerji): Vsebujejo poslovno logiko aplikacije. Obdelujejo zaht
 
 ### Front End (React)
 
-#### AddBranchOffice.js
-
-
 Front end aplikacije je razvit v Reactu, JavaScript knjižnici za gradnjo uporabniških vmesnikov. Vključuje naslednje komponente:
 
 Komponente Reacta: Definirajo delčke uporabniškega vmesnika, kot so gumbi, obrazci, sezname itd.
@@ -33,4 +30,7 @@ React omogoča dinamično interakcijo z uporabnikom in posodabljanje vsebine bre
 ## Back End
 
 ## Front End
+
+#### AddBranchOffice.js
+
 
