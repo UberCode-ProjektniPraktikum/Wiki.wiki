@@ -65,7 +65,7 @@ Med samim izvajanjem skripte se podatki o poslovalnicah shranijo v datoteko `ime
 
 ## Program za pretvorbo naslovov v geolokacije
 
-V tem direktoriju se nahaja program, ki pretvori naslove v geolokacije. Program je napisan v javascriptu in uporablja google-ov geolocation api za pretvorbo naslovov v geolokacije.
+Program pretvori naslove v geolokacije. Program je napisan v javascriptu in uporablja google-ov geolocation api za pretvorbo naslovov v geolokacije.
 Program prebere datoteke, ki so bile pridobljene z skraperji lokacij in se nahajajo v direktoriju `Locations`. Za vsako poslovalnico se pridobi naslov in se ta naslov pretvori v geolokacijo. Geolokacija se shrani v datoteko z imenom `ime-poslovalnice.json`, katera se shrani v direktorij `GeoLocations`.
 
 ### Navodila za uporabo:
