@@ -51,3 +51,605 @@ Ko uporabnik izpolni in pošlje obrazec:
 - Podatki o novi podružnici se pošljejo na strežnik preko HTTP zahteve POST.
 - Ob uspešnem oddajanju se obrazec ponastavi in uporabniku se prikaže obvestilo o uspešnem dodajanju podružnice.
 
+## AddDiscountCard.js:
+
+### Opis
+Komponenta **Dodajanje Popustne Kartice** v React-u omogoča uporabnikom, da dodajo novo popustno kartico v aplikacijo. Oblikovana je kot obrazec, ki zbira različne podrobnosti o popustni kartici.
+
+### Polja Obrazca
+- **Ime**: Ime popustne kartice.
+- **Ima Številko**: Polje, ki določa, ali ima popustna kartica številko ali ne.
+- **Prodajalec**: Prodajalec, povezan s to popustno kartico.
+
+### Oddaja Obrazca
+Ko uporabnik izpolni in pošlje obrazec:
+- Podatki o novi popustni kartici se pošljejo na strežnik preko HTTP zahteve POST.
+- Ob uspešnem oddajanju se obrazec ponastavi in uporabniku se prikaže obvestilo o uspešnem dodajanju popustne kartice.
+
+### AddItem.js:
+
+#### Opis
+Komponenta **Dodajanje Izdelka** v React-u omogoča uporabnikom, da dodajo nov izdelek v aplikacijo. Oblikovana je kot obrazec, ki zbira različne podrobnosti o izdelku.
+
+#### Polja Obrazca
+- **Ime**: Ime izdelka.
+- **Kategorija**: Kategorija izdelka.
+- **EAN**: EAN koda izdelka.
+- **URL Slike**: URL naslov slike izdelka.
+- **Cena**: Cena izdelka.
+- **Cena na enoto**: Cena izdelka na enoto.
+- **Enota**: Enota izdelka.
+- **Masa**: Masa izdelka.
+- **Znamka**: Znamka izdelka.
+- **Na zalogi**: Polje, ki določa, ali je izdelek na zalogi ali ne.
+- **Prodajalec**: Prodajalec, povezan s tem izdelkom.
+
+#### Oddaja Obrazca
+Ko uporabnik izpolni in pošlje obrazec:
+- Podatki o novem izdelku se pošljejo na strežnik preko HTTP zahteve POST.
+- Ob uspešnem oddajanju se obrazec ponastavi in uporabniku se prikaže obvestilo o uspešnem dodajanju izdelka.
+
+### AddItemDiscount.js:
+
+#### Opis
+Komponenta **Dodajanje Popustnega Izdelka** v React-u omogoča uporabnikom, da dodajo nov popustni izdelek v aplikacijo. Oblikovana je kot obrazec, ki zbira različne podrobnosti o popustnem izdelku.
+
+#### Polja Obrazca
+- **Ime Popusta**: Ime popustnega izdelka.
+- **EAN**: EAN koda izdelka.
+- **Cena**: Cena izdelka.
+- **Cena s Popustom**: Cena izdelka s popustom.
+- **Velikost Popusta**: Velikost popusta na izdelek.
+- **Veljaven Od**: Datum, od katerega je popust veljaven.
+- **Veljaven Do**: Datum, do katerega je popust veljaven.
+- **Popustna Kartica**: Polje, ki določa, ali je za popust potrebna popustna kartica.
+- **Prodajalec**: Prodajalec, povezan s tem popustnim izdelkom.
+
+#### Oddaja Obrazca
+Ko uporabnik izpolni in pošlje obrazec:
+- Podatki o novem popustnem izdelku se pošljejo na strežnik preko HTTP zahteve POST.
+- Ob uspešnem oddajanju se obrazec ponastavi in uporabniku se prikaže obvestilo o uspešnem dodajanju popustnega izdelka.
+
+### AddSeller.js:
+
+#### Opis
+Komponenta **Dodajanje Prodajalca** v React-u omogoča uporabnikom, da dodajo novega prodajalca v aplikacijo. Oblikovana je kot obrazec, ki zbira različne podrobnosti o prodajalcu.
+
+#### Polja Obrazca
+- **Ime**: Ime prodajalca.
+- **E-pošta**: E-poštni naslov prodajalca.
+- **Telefonska Številka**: Telefonska številka prodajalca.
+- **Podružnice**: Seznam podružnic, povezanih s prodajalcem.
+
+#### Oddaja Obrazca
+Ko uporabnik izpolni in pošlje obrazec:
+- Podatki o novem prodajalcu se pošljejo na strežnik preko HTTP zahteve POST.
+- Ob uspešnem oddajanju se obrazec ponastavi in uporabniku se prikaže obvestilo o uspešnem dodajanju prodajalca.
+
+### AddShoppingList.js:
+
+#### Opis
+Komponenta **Dodajanje Nakupovalne Liste** v React-u omogoča uporabnikom, da dodajo novo nakupovalno listo v aplikacijo. Oblikovana je kot obrazec, ki zbira podrobnosti o nakupovalni listi.
+
+#### Polja Obrazca
+- **Ime**: Ime nakupovalne liste.
+
+#### Oddaja Obrazca
+Ko uporabnik izpolni in pošlje obrazec:
+- Podatki o novi nakupovalni listi se pošljejo na strežnik preko HTTP zahteve POST.
+- Ob uspešnem oddajanju se obrazec ponastavi in uporabniku se prikaže obvestilo o uspešnem dodajanju nakupovalne liste.
+
+### AdminLogin.js:
+
+#### Opis
+Komponenta **AdminLogin** v React-u omogoča administratorjem, da se prijavijo v aplikacijo. Oblikovana je kot obrazec, ki zbira uporabniško ime in geslo administratorja.
+
+#### Polja Obrazca
+- **Uporabniško Ime**: Uporabniško ime administratorja.
+- **Geslo**: Geslo administratorja.
+
+#### Oddaja Obrazca
+Ko administrator izpolni in pošlje obrazec:
+- Podatki za prijavo se pošljejo na strežnik preko HTTP zahteve POST.
+- Ob uspešni prijavi se uporabniku prikaže obvestilo o uspešni prijavi in se preusmeri na profilno stran.
+
+### CheapestSeller.js:
+
+#### Opis
+Komponenta **CheapestSeller** v React-u omogoča uporabnikom, da najdejo najcenejšega prodajalca za izbrane izdelke. Oblikovana je kot seznam, ki prikazuje podrobnosti o izdelkih in skupno ceno.
+
+#### Funkcionalnosti
+- Prikazuje podrobnosti o izdelkih, kot so ime, blagovna znamka, kategorija, cena, popust in količina.
+- Omogoča uporabnikom, da označijo izdelke, ki so jih kupili.
+- Omogoča uporabnikom, da končajo nakupovanje in odstranijo označene izdelke iz seznama.
+
+#### Uporaba
+Komponenta se aktivira, ko uporabnik izbere možnost za iskanje najcenejšega prodajalca. Po prejemu podatkov o izdelkih iz strežnika se prikaže seznam izdelkov z najcenejšim prodajalcem. Uporabniki lahko označijo izdelke, ki so jih kupili, in končajo nakupovanje, kar odstrani označene izdelke iz seznama.
+
+### DiscountCard.js:
+
+#### Opis
+Komponenta **DiscountCard** v React-u omogoča uporabnikom, da upravljajo s popustnimi karticami v aplikaciji. Vključuje komponente za dodajanje in spreminjanje popustnih kartic.
+
+#### Dodajanje Popustne Kartice
+Komponenta **AddDiscountCard** omogoča uporabnikom, da dodajo novo popustno kartico. Oblikovana je kot obrazec, ki zbira različne podrobnosti o popustni kartici.
+
+##### Polja Obrazca
+- **Ime**: Ime popustne kartice.
+- **Prodajalec**: Prodajalec, povezan s to popustno kartico.
+- **Popust**: Vrednost popusta, ki ga nudi popustna kartica.
+
+##### Oddaja Obrazca
+Ko uporabnik izpolni in pošlje obrazec:
+- Podatki o novi popustni kartici se pošljejo na strežnik preko HTTP zahteve POST.
+- Ob uspešnem oddajanju se obrazec ponastavi in uporabniku se prikaže obvestilo o uspešnem dodajanju popustne kartice.
+
+#### Spreminjanje Popustne Kartice
+Komponenta **ModifyDiscountCard** omogoča uporabnikom, da spremenijo podatke o obstoječi popustni kartici. Oblikovana je kot obrazec, ki prikazuje trenutne podrobnosti o popustni kartici in omogoča njihovo spreminjanje.
+
+### EditBranchOffice.js:
+
+#### Opis
+Komponenta **EditBranchOffice** v React-u omogoča uporabnikom, da urejajo obstoječe podružnice v aplikaciji. Oblikovana je kot obrazec, ki prikazuje trenutne podrobnosti o podružnici in omogoča njihovo spreminjanje.
+
+#### Polja Obrazca
+- **Ime**: Ime podružnice.
+- **Tip Lokacije**: Vrsta lokacije (privzeto nastavljeno na 'Point').
+- **Zemljepisna Širina in Dolžina**: Koordinate lokacije podružnice.
+- **Telefonska Številka**: Telefonska številka podružnice.
+- **Prodajalec**: Prodajalec, povezan s to podružnico.
+- **Naslov**: Naslov podružnice.
+- **Delovni Čas**: Delovni čas podružnice za vsak dan v tednu.
+- **Zaprte Datumi**: Datumi, ko je podružnica zaprta.
+
+#### Oddaja Obrazca
+Ko uporabnik izpolni in pošlje obrazec:
+- Podatki o spremenjeni podružnici se pošljejo na strežnik preko HTTP zahteve PUT.
+- Ob uspešnem oddajanju se obrazec ponastavi in uporabniku se prikaže obvestilo o uspešnem urejanju podružnice.
+
+### EditDiscountCard.js:
+
+#### Opis
+Komponenta **EditDiscountCard** v React-u omogoča uporabnikom, da urejajo obstoječe popustne kartice v aplikaciji. Oblikovana je kot obrazec, ki prikazuje trenutne podrobnosti o popustni kartici in omogoča njihovo spreminjanje.
+
+#### Polja Obrazca
+- **Ime**: Ime popustne kartice.
+- **Ima Številko**: Označuje, ali ima popustna kartica številko.
+- **Prodajalec**: Prodajalec, povezan s to popustno kartico.
+
+#### Oddaja Obrazca
+Ko uporabnik izpolni in pošlje obrazec:
+- Podatki o spremenjeni popustni kartici se pošljejo na strežnik preko HTTP zahteve PUT.
+- Ob uspešnem oddajanju se obrazec ponastavi in uporabniku se prikaže obvestilo o uspešnem urejanju popustne kartice.
+
+### EditItem.js:
+
+#### Opis
+Komponenta **EditItem** v React-u omogoča uporabnikom, da urejajo obstoječe izdelke v aplikaciji. Oblikovana je kot obrazec, ki prikazuje trenutne podrobnosti o izdelku in omogoča njihovo spreminjanje.
+
+#### Polja Obrazca
+- **Ime**: Ime izdelka.
+- **Kategorija**: Kategorija izdelka.
+- **EAN**: EAN koda izdelka.
+- **Slika**: URL slike izdelka.
+- **Cena**: Cena izdelka.
+- **Cena na enoto**: Cena izdelka na enoto.
+- **Enota**: Enota izdelka.
+- **Masa**: Masa izdelka.
+- **Blagovna znamka**: Blagovna znamka izdelka.
+- **Na zalogi**: Označuje, ali je izdelek na zalogi.
+- **Prodajalec**: Prodajalec, povezan s tem izdelkom.
+
+#### Oddaja Obrazca
+Ko uporabnik izpolni in pošlje obrazec:
+- Podatki o spremenjenem izdelku se pošljejo na strežnik preko HTTP zahteve PUT.
+- Ob uspešnem oddajanju se obrazec ponastavi in uporabniku se prikaže obvestilo o uspešnem urejanju izdelka.
+
+### EditDiscountItem.js:
+
+#### Opis
+Komponenta **EditDiscountItem** v React-u omogoča uporabnikom, da urejajo obstoječe popustne izdelke v aplikaciji. Oblikovana je kot obrazec, ki prikazuje trenutne podrobnosti o popustnem izdelku in omogoča njihovo spreminjanje.
+
+#### Polja Obrazca
+- **Ime Popusta**: Ime popustnega izdelka.
+- **Cena**: Cena izdelka.
+- **Cena s Popustom**: Cena izdelka s popustom.
+- **Velikost Popusta**: Velikost popusta.
+- **Veljaven Od**: Datum, od katerega je popust veljaven.
+- **Veljaven Do**: Datum, do katerega je popust veljaven.
+- **Popustna Kartica**: Označuje, ali je za popust potrebna popustna kartica.
+- **Prodajalec**: Prodajalec, povezan s tem popustnim izdelkom.
+
+#### Oddaja Obrazca
+Ko uporabnik izpolni in pošlje obrazec:
+- Podatki o spremenjenem popustnem izdelku se pošljejo na strežnik preko HTTP zahteve PUT.
+- Ob uspešnem oddajanju se obrazec ponastavi in uporabniku se prikaže obvestilo o uspešnem urejanju popustnega izdelka.
+
+### EditSeller.js:
+
+#### Opis
+Komponenta **EditSeller** v React-u omogoča uporabnikom, da urejajo obstoječe prodajalce v aplikaciji. Oblikovana je kot obrazec, ki prikazuje trenutne podrobnosti o prodajalcu in omogoča njihovo spreminjanje.
+
+#### Polja Obrazca
+- **Ime**: Ime prodajalca.
+- **Telefonska Številka**: Telefonska številka prodajalca.
+- **Email**: Email naslov prodajalca.
+
+#### Oddaja Obrazca
+Ko uporabnik izpolni in pošlje obrazec:
+- Podatki o spremenjenem prodajalcu se pošljejo na strežnik preko HTTP zahteve PUT.
+- Ob uspešnem oddajanju se obrazec ponastavi in uporabniku se prikaže obvestilo o uspešnem urejanju prodajalca.
+
+### EditShoppingList.js:
+
+#### Opis
+Komponenta **EditShoppingList** v React-u omogoča uporabnikom, da urejajo obstoječe nakupovalne sezname v aplikaciji. Oblikovana je kot obrazec, ki prikazuje trenutne podrobnosti o nakupovalnem seznamu in omogoča njihovo spreminjanje.
+
+#### Polja Obrazca
+- **Ime**: Ime nakupovalnega seznama.
+- **Izdelki**: Seznam izdelkov na nakupovalnem seznamu. Vsak izdelek vključuje EAN kodo in količino.
+
+#### Oddaja Obrazca
+Ko uporabnik izpolni in pošlje obrazec:
+- Podatki o spremenjenem nakupovalnem seznamu se pošljejo na strežnik preko HTTP zahteve PUT.
+- Ob uspešnem oddajanju se obrazec ponastavi in uporabniku se prikaže obvestilo o uspešnem urejanju nakupovalnega seznama.
+
+### Header.js:
+
+#### Opis
+Komponenta **Header** v React-u prikazuje glavo aplikacije, ki vključuje navigacijsko vrstico. Navigacijska vrstica vsebuje povezave do različnih delov aplikacije, ki so dostopni glede na to, ali je uporabnik prijavljen ali ne.
+
+#### Navigacijske Povezave
+- **Home**: Povezava do domače strani.
+- **Profile**: Povezava do profila uporabnika (vidno samo, če je uporabnik prijavljen).
+- **Map**: Povezava do zemljevida (vidno samo, če je uporabnik prijavljen).
+- **Seller**: Povezava do prodajalca (vidno samo, če je uporabnik prijavljen).
+- **Branch Office**: Povezava do podružnice (vidno samo, če je uporabnik prijavljen).
+- **Item**: Povezava do izdelka (vidno samo, če je uporabnik prijavljen).
+- **Discount Card**: Povezava do popustne kartice (vidno samo, če je uporabnik prijavljen).
+- **Discount Item**: Povezava do popustnega izdelka (vidno samo, če je uporabnik prijavljen).
+- **Create List**: Povezava do ustvarjanja seznama (vidno samo, če je uporabnik prijavljen).
+- **My Lists**: Povezava do mojih seznamov (vidno samo, če je uporabnik prijavljen).
+- **Login**: Povezava do prijave (vidno samo, če uporabnik ni prijavljen).
+- **Register**: Povezava do registracije (vidno samo, če uporabnik ni prijavljen).
+- **Logout**: Povezava do odjave (vidno samo, če je uporabnik prijavljen).
+
+#### Funkcionalnost
+Komponenta **Header** uporablja kontekst uporabnika za določanje, katere povezave so vidne. Če je uporabnik prijavljen, so prikazane povezave, ki so relevantne za prijavljene uporabnike. Če uporabnik ni prijavljen, so prikazane povezave za prijavo in registracijo.
+
+### ItemSearch.js:
+
+#### Opis
+Komponenta **ItemSearch** v React-u omogoča uporabnikom, da iščejo izdelke v aplikaciji. Oblikovana je kot iskalno polje, ki zbira iskalni izraz uporabnika.
+
+#### Polje Iskanja
+- **Add Item**: Iskalni izraz uporabnika.
+
+#### Izvajanje Iskanja
+Ko uporabnik vpiše iskalni izraz in klikne na gumb za iskanje:
+- Iskalni izraz se pošlje na strežnik preko HTTP zahteve GET.
+- Strežnik vrne seznam izdelkov, ki ustrezajo iskalnemu izrazu.
+- Seznam izdelkov se prikaže uporabniku.
+- Če iskanje ne vrne nobenih rezultatov, se prikaže sporočilo "No items found".
+
+### LocationInfo.js:
+
+#### Opis
+Komponenta **LocationInfo** v React-u prikazuje podrobnosti o določeni lokaciji. Te podrobnosti vključujejo ime lokacije, naslov, telefonsko številko, delovni čas in datume, ko je lokacija zaprta.
+
+#### Lastnosti
+- **location**: Objekt, ki vsebuje podrobnosti o lokaciji.
+- **toggleMoreInfo**: Funkcija, ki omogoča prikaz ali skrivanje dodatnih informacij o lokaciji.
+- **moreInfoVisibility**: Stanje, ki določa, ali so dodatne informacije o lokaciji vidne ali ne.
+
+#### Funkcionalnost
+Komponenta **LocationInfo** prikazuje podrobnosti o lokaciji, ki vključujejo ime lokacije, naslov in telefonsko številko. Uporabnik lahko klikne na povezavo "Show Info" ali "Hide Info", da prikaže ali skrije dodatne informacije, ki vključujejo delovni čas in datume, ko je lokacija zaprta.
+
+### Login.js:
+
+#### Opis
+Komponenta **Login** v React-u omogoča uporabnikom, da se prijavijo v aplikacijo. Oblikovana je kot obrazec, ki zbira uporabniško ime in geslo uporabnika.
+
+#### Polja Obrazca
+- **Username**: Uporabniško ime uporabnika.
+- **Password**: Geslo uporabnika.
+
+#### Oddaja Obrazca
+Ko uporabnik izpolni in pošlje obrazec:
+- Podatki o prijavi se pošljejo na strežnik preko HTTP zahteve POST.
+- Ob uspešni prijavi se uporabnik preusmeri na profilno stran.
+- Če prijava ni uspešna, se prikaže napaka "Invalid username or password".
+
+### Logout.js:
+
+#### Opis
+Komponenta **Logout** v React-u omogoča uporabnikom, da se odjavijo iz aplikacije. Ob odjavi se uporabniški in JWT token kontekst nastavita na null.
+
+#### Funkcionalnost
+Ko se komponenta naloži:
+- Uporabniški in JWT token kontekst se nastavita na null.
+- Izvede se HTTP zahteva GET na strežnik za odjavo uporabnika.
+- Uporabnik se preusmeri na domačo stran.
+
+#### Uporaba
+Komponenta **Logout** se lahko uporabi za odjavo uporabnika iz aplikacije. Po odjavi se uporabnik preusmeri na domačo stran.
+
+### Map.js:
+
+#### Opis
+Komponenta **Map** v React-u omogoča uporabnikom, da vidijo lokacije podružnic na zemljevidu. Zemljevid prikazuje markerje za vsako podružnico, ki so oblikovani glede na ime prodajalca in stanje odprtosti podružnice.
+
+#### Lastnosti
+- **isOpenNow**: Stanje, ki določa, ali se prikažejo samo trenutno odprte podružnice ali vse.
+- **selectedSellers**: Seznam izbranih prodajalcev, katerih podružnice se prikažejo na zemljevidu.
+- **radius**: Radij iskanja za prikaz podružnic v določenem radiju od uporabnikove lokacije.
+- **isSliderActive**: Stanje, ki določa, ali je aktiviran drsnik za izbiro radija iskanja.
+
+#### Funkcionalnost
+Komponenta **Map** prikazuje zemljevid z markerji za vsako podružnico. Markerji so oblikovani glede na ime prodajalca in stanje odprtosti podružnice. Uporabnik lahko izbere, ali želi videti samo trenutno odprte podružnice ali vse, in lahko izbere, kateri prodajalci se prikažejo na zemljevidu. Prav tako lahko uporabnik aktivira drsnik za izbiro radija iskanja, da se prikažejo samo podružnice v določenem radiju od njegove lokacije.
+
+### MapFilter.js:
+
+#### Opis
+Komponenta **MapFilter** v React-u omogoča uporabnikom, da filtrirajo podružnice, ki se prikažejo na zemljevidu. Uporabniki lahko izberejo, kateri prodajalci se prikažejo na zemljevidu, ali se prikažejo samo trenutno odprte podružnice, in lahko aktivirajo drsnik za izbiro radija iskanja.
+
+#### Lastnosti
+- **selectedSellers**: Seznam izbranih prodajalcev, katerih podružnice se prikažejo na zemljevidu.
+- **isOpenNow**: Stanje, ki določa, ali se prikažejo samo trenutno odprte podružnice ali vse.
+- **setRadius**: Funkcija za nastavitev radija iskanja.
+- **isSliderActive**: Stanje, ki določa, ali je aktiviran drsnik za izbiro radija iskanja.
+- **setIsSliderActive**: Funkcija za nastavitev stanja drsnika.
+
+#### Funkcionalnost
+Komponenta **MapFilter** omogoča uporabnikom, da filtrirajo podružnice, ki se prikažejo na zemljevidu. Uporabniki lahko izberejo, kateri prodajalci se prikažejo na zemljevidu, in ali se prikažejo samo trenutno odprte podružnice. Prav tako lahko uporabniki aktivirajo drsnik za izbiro radija iskanja, da se prikažejo samo podružnice v določenem radiju od njihove lokacije.
+
+### ModifyBranchOffice.js:
+
+#### Opis
+Komponenta **ModifyBranchOffice** v React-u omogoča uporabnikom, da urejajo podatke o obstoječih podružnicah v aplikaciji. Uporabniki lahko izberejo podružnico, ki jo želijo urediti, in spremenijo njene podrobnosti.
+
+#### Lastnosti
+- **triggerRender**: Stanje, ki sproži ponovno renderiranje komponente.
+- **page**: Trenutna stran, ki se prikazuje.
+- **size**: Število podružnic, ki se prikazujejo na stran.
+- **totalPages**: Skupno število strani.
+- **sellers**: Seznam vseh prodajalcev.
+- **selectedSellers**: Seznam izbranih prodajalcev, katerih podružnice se prikažejo na strani.
+- **filter**: Filter za prikaz podružnic.
+
+#### Funkcionalnost
+Komponenta **ModifyBranchOffice** omogoča uporabnikom, da urejajo podatke o obstoječih podružnicah. Uporabniki lahko izberejo podružnico, ki jo želijo urediti, in spremenijo njene podrobnosti, vključno z imenom, naslovom, telefonsko številko, delovnim časom in datumi, ko je podružnica zaprta. Prav tako lahko uporabniki izbrišejo podružnico.
+
+#### Uporaba
+Komponenta **ModifyBranchOffice** se lahko uporabi za urejanje podatkov o obstoječih podružnicah. Po uspešnem urejanju se podatki o podružnici posodobijo na strežniku.
+
+### ModifyDiscountCard.js:
+
+#### Opis
+Komponenta **ModifyDiscountCard** v React-u omogoča uporabnikom, da urejajo podatke o obstoječih popustniških karticah v aplikaciji. Uporabniki lahko izberejo popustniško kartico, ki jo želijo urediti, in spremenijo njene podrobnosti.
+
+#### Lastnosti
+- **triggerRender**: Stanje, ki sproži ponovno renderiranje komponente.
+
+#### Funkcionalnost
+Komponenta **ModifyDiscountCard** omogoča uporabnikom, da urejajo podatke o obstoječih popustniških karticah. Uporabniki lahko izberejo popustniško kartico, ki jo želijo urediti, in spremenijo njene podrobnosti, vključno z imenom in prodajalcem. Prav tako lahko uporabniki izbrišejo popustniško kartico.
+
+#### Uporaba
+Komponenta **ModifyDiscountCard** se lahko uporabi za urejanje podatkov o obstoječih popustniških karticah. Po uspešnem urejanju se podatki o popustniški kartici posodobijo na strežniku.
+
+### ModifyItem.js:
+
+#### Opis
+Komponenta **ModifyItem** v React-u omogoča uporabnikom, da urejajo podatke o obstoječih izdelkih v aplikaciji. Uporabniki lahko izberejo izdelek, ki ga želijo urediti, in spremenijo njegove podrobnosti.
+
+#### Lastnosti
+- **triggerRender**: Stanje, ki sproži ponovno renderiranje komponente.
+
+#### Funkcionalnost
+Komponenta **ModifyItem** omogoča uporabnikom, da urejajo podatke o obstoječih izdelkih. Uporabniki lahko izberejo izdelek, ki ga želijo urediti, in spremenijo njegove podrobnosti, vključno z imenom, opisom, ceno in količino na zalogi. Prav tako lahko uporabniki izbrišejo izdelek.
+
+#### Uporaba
+Komponenta **ModifyItem** se lahko uporabi za urejanje podatkov o obstoječih izdelkih. Po uspešnem urejanju se podatki o izdelku posodobijo na strežniku.
+
+### ModifyDiscountItem.js:
+
+#### Opis
+Komponenta **ModifyDiscountItem** v React-u omogoča uporabnikom, da urejajo podatke o obstoječih popustnih izdelkih v aplikaciji. Uporabniki lahko izberejo popustni izdelek, ki ga želijo urediti, in spremenijo njegove podrobnosti.
+
+#### Lastnosti
+- **triggerRender**: Stanje, ki sproži ponovno renderiranje komponente.
+
+#### Funkcionalnost
+Komponenta **ModifyDiscountItem** omogoča uporabnikom, da urejajo podatke o obstoječih popustnih izdelkih. Uporabniki lahko izberejo popustni izdelek, ki ga želijo urediti, in spremenijo njegove podrobnosti, vključno z imenom popusta, ceno, popustno ceno, velikostjo popusta, veljavnostjo in ali je povezan s popustno kartico. Prav tako lahko uporabniki izbrišejo popustni izdelek.
+
+#### Uporaba
+Komponenta **ModifyDiscountItem** se lahko uporabi za urejanje podatkov o obstoječih popustnih izdelkih. Po uspešnem urejanju se podatki o popustnem izdelku posodobijo na strežniku.
+
+### ModifySeller.js:
+
+#### Opis
+Komponenta **ModifySeller** v React-u omogoča uporabnikom, da urejajo podatke o obstoječih prodajalcih v aplikaciji. Uporabniki lahko izberejo prodajalca, ki ga želijo urediti, in spremenijo njegove podrobnosti.
+
+#### Lastnosti
+- **triggerRender**: Stanje, ki sproži ponovno renderiranje komponente.
+
+#### Funkcionalnost
+Komponenta **ModifySeller** omogoča uporabnikom, da urejajo podatke o obstoječih prodajalcih. Uporabniki lahko izberejo prodajalca, ki ga želijo urediti, in spremenijo njegove podrobnosti, vključno z imenom, telefonsko številko in e-pošto. Prav tako lahko uporabniki izbrišejo prodajalca.
+
+#### Uporaba
+Komponenta **ModifySeller** se lahko uporabi za urejanje podatkov o obstoječih prodajalcih. Po uspešnem urejanju se podatki o prodajalcu posodobijo na strežniku.
+
+### MoveToUserLocationButton.js:
+
+#### Opis
+Komponenta **MoveToUserLocationButton** v React-u omogoča uporabnikom, da se premaknejo na svojo trenutno lokacijo na zemljevidu. Oblikovana je kot gumb, ki ob kliku izvede to funkcionalnost.
+
+#### Funkcionalnost
+Komponenta **MoveToUserLocationButton** omogoča uporabnikom, da se premaknejo na svojo trenutno lokacijo na zemljevidu. To doseže z uporabo geolokacijske funkcionalnosti brskalnika, ki pridobi trenutne koordinate uporabnika in premakne zemljevid na to lokacijo.
+
+#### Uporaba
+Komponenta **MoveToUserLocationButton** se lahko uporabi za premikanje zemljevida na trenutno lokacijo uporabnika. To je koristno, če uporabnik želi hitro najti svojo lokacijo na zemljevidu.
+
+### MyShoppingLists.js:
+
+#### Opis
+Komponenta **MyShoppingLists** v React-u omogoča uporabnikom, da pregledajo svoje nakupovalne sezname. Uporabniki lahko izberejo seznam, ki ga želijo urediti, izbrišejo seznam ali delijo seznam z drugim uporabnikom.
+
+#### Funkcionalnost
+Komponenta **MyShoppingLists** omogoča uporabnikom, da pregledajo svoje nakupovalne sezname. Uporabniki lahko izberejo seznam, ki ga želijo urediti, izbrišejo seznam ali delijo seznam z drugim uporabnikom. Sezname je mogoče deliti z drugimi uporabniki, tako da vnesete njihovo uporabniško ime.
+
+#### Uporaba
+Komponenta **MyShoppingLists** se lahko uporabi za pregledovanje, urejanje, brisanje in deljenje nakupovalnih seznamov. Po uspešnem urejanju, brisanju ali deljenju se podatki o seznamu posodobijo na strežniku.
+
+### PageSizeSelector.js:
+
+#### Opis
+Komponenta **PageSizeSelector** v React-u omogoča uporabnikom, da izberejo število elementov, ki jih želijo prikazati na strani. Oblikovana je kot spustni meni, ki omogoča izbiro med različnimi možnostmi.
+
+#### Lastnosti
+- **size**: Trenutna izbrana velikost strani.
+- **onSizeChange**: Funkcija, ki se pokliče, ko uporabnik spremeni izbrano velikost strani.
+
+#### Funkcionalnost
+Komponenta **PageSizeSelector** omogoča uporabnikom, da izberejo število elementov, ki jih želijo prikazati na strani. To doseže z uporabo spustnega menija, ki omogoča izbiro med različnimi možnostmi (15, 30, 45). Ko uporabnik izbere novo velikost strani, se pokliče funkcija `onSizeChange`, ki posodobi trenutno izbrano velikost strani.
+
+#### Uporaba
+Komponenta **PageSizeSelector** se lahko uporabi za nadzor nad številom elementov, ki se prikazujejo na strani. To je koristno za strani, ki prikazujejo veliko število elementov in želijo uporabnikom omogočiti, da prilagodijo število prikazanih elementov.
+
+### Pagination.js:
+
+#### Opis
+Komponenta **Pagination** v React-u omogoča uporabnikom, da navigirajo med stranmi. Oblikovana je kot niz gumbov, ki omogočajo premikanje naprej in nazaj med stranmi ter neposredno skakanje na določeno stran.
+
+#### Lastnosti
+- **pageName**: Ime strani, ki se uporablja za navigacijo.
+- **page**: Trenutna stran.
+- **totalPages**: Skupno število strani.
+- **size**: Število elementov na strani.
+- **filter**: Filter, ki se uporablja za filtriranje elementov na strani.
+- **onPageChange**: Funkcija, ki se pokliče, ko uporabnik spremeni stran.
+
+#### Funkcionalnost
+Komponenta **Pagination** omogoča uporabnikom, da navigirajo med stranmi. To doseže z uporabo gumbov, ki omogočajo premikanje naprej in nazaj med stranmi ter neposredno skakanje na določeno stran. Ko uporabnik izbere novo stran, se pokliče funkcija `onPageChange`, ki posodobi trenutno izbrano stran.
+
+#### Uporaba
+Komponenta **Pagination** se lahko uporabi za navigacijo med stranmi. To je koristno za strani, ki prikazujejo veliko število elementov in želijo uporabnikom omogočiti, da enostavno navigirajo med stranmi.
+
+### PriceHistoryGraph.js:
+
+#### Opis
+Komponenta **PriceHistoryGraph** v React-u omogoča uporabnikom, da prikažejo zgodovino cen izbranega izdelka. Oblikovana je kot graf, ki prikazuje spremembe cen skozi čas.
+
+#### Lastnosti
+- **data**: Podatki, ki se uporabljajo za izris grafa.
+- **token**: Avtentikacijski žeton, ki se uporablja za pridobivanje podatkov iz strežnika.
+- **location**: Lokacija, ki se uporablja za pridobivanje podatkov o izdelku.
+- **ean**: EAN koda izdelka, ki se uporablja za pridobivanje podatkov o izdelku.
+
+#### Funkcionalnost
+Komponenta **PriceHistoryGraph** omogoča uporabnikom, da prikažejo zgodovino cen izbranega izdelka. To doseže z uporabo knjižnice D3 za izris grafa in Axios za pridobivanje podatkov iz strežnika. Ko uporabnik izbere izdelek, se podatki o izdelku pridobijo iz strežnika in se uporabijo za izris grafa.
+
+#### Uporaba
+Komponenta **PriceHistoryGraph** se lahko uporabi za prikaz zgodovine cen izbranega izdelka. To je koristno za uporabnike, ki želijo spremljati spremembe cen izdelkov skozi čas.
+
+### Profile.js:
+
+#### Opis
+Komponenta **Profile** v React-u omogoča uporabnikom, da pregledajo svoj profil. Oblikovana je kot stran, ki prikazuje podrobnosti o uporabnikovem profilu, kot so uporabniško ime, e-pošta in avatar.
+
+#### Lastnosti
+- **UserContext**: Kontekst, ki se uporablja za pridobivanje podatkov o trenutno prijavljenem uporabniku.
+- **profile**: Stanje, ki hrani podatke o profilu uporabnika.
+
+#### Funkcionalnost
+Komponenta **Profile** omogoča uporabnikom, da pregledajo svoj profil. To doseže z uporabo konteksta `UserContext` za pridobivanje podatkov o trenutno prijavljenem uporabniku in stanja `profile` za shranjevanje teh podatkov. Ko se komponenta naloži, se izvede zahteva GET na strežnik za pridobitev podatkov o profilu uporabnika.
+
+#### Uporaba
+Komponenta **Profile** se lahko uporabi za prikaz podrobnosti o profilu uporabnika. To je koristno za uporabnike, ki želijo pregledati svoje podatke ali posodobiti svoj profil.
+
+### Register.js:
+
+#### Opis
+Komponenta **Register** v React-u omogoča uporabnikom, da se registrirajo v aplikacijo. Oblikovana je kot obrazec, ki zbira podrobnosti o uporabniku, kot so uporabniško ime, e-pošta in geslo.
+
+#### Polja Obrazca
+- **Email**: E-poštni naslov uporabnika.
+- **Username**: Uporabniško ime uporabnika.
+- **Password**: Geslo uporabnika.
+- **Image**: Slika uporabnika.
+
+#### Oddaja Obrazca
+Ko uporabnik izpolni in pošlje obrazec:
+- Podatki o novem uporabniku se pošljejo na strežnik preko HTTP zahteve POST.
+- Ob uspešni registraciji se uporabnik preusmeri na domačo stran.
+- Če registracija ni uspešna, se obrazec ponastavi in prikaže se napaka.
+
+#### Dodatne Funkcionalnosti
+- **CAPTCHA**: Za preverjanje, ali je uporabnik človek, se uporablja Google reCAPTCHA.
+
+### SellerSelector.js:
+
+#### Opis
+Komponenta **SellerSelector** v React-u omogoča uporabnikom, da izberejo prodajalce za filtriranje elementov. Oblikovana je kot niz potrditvenih polj, ki omogočajo izbiro več prodajalcev.
+
+#### Lastnosti
+- **page**: Trenutna stran.
+- **pageName**: Ime strani, ki se uporablja za navigacijo.
+- **sellers**: Seznam vseh prodajalcev.
+- **selectedSellers**: Seznam trenutno izbranih prodajalcev.
+- **setSelectedSellers**: Funkcija, ki posodobi seznam izbranih prodajalcev.
+- **size**: Število elementov na strani.
+- **filter**: Filter, ki se uporablja za filtriranje elementov na strani.
+- **setFilter**: Funkcija, ki posodobi filter.
+
+#### Funkcionalnost
+Komponenta **SellerSelector** omogoča uporabnikom, da izberejo prodajalce za filtriranje elementov. To doseže z uporabo potrditvenih polj, ki omogočajo izbiro več prodajalcev. Ko uporabnik izbere ali odstrani prodajalca, se posodobi seznam `selectedSellers` in filter.
+
+#### Uporaba
+Komponenta **SellerSelector** se lahko uporabi za filtriranje elementov na podlagi izbranih prodajalcev. To je koristno za strani, ki prikazujejo elemente različnih prodajalcev in želijo uporabnikom omogočiti, da prilagodijo prikazane elemente.
+
+### UserStats.js:
+
+#### Opis
+Komponenta **UserStats** v React-u omogoča uporabnikom, da prikažejo statistiko obiskanih trgovin. Oblikovana je kot graf, ki prikazuje obiskane trgovine uporabnika.
+
+#### Lastnosti
+- **token**: Avtentikacijski žeton, ki se uporablja za pridobivanje podatkov iz strežnika.
+- **ref**: Referenca na DOM element, ki se uporablja za prikaz grafa.
+
+#### Funkcionalnost
+Komponenta **UserStats** omogoča uporabnikom, da prikažejo statistiko obiskanih trgovin. To doseže z uporabo knjižnice D3 za izris grafa in Fetch API za pridobivanje podatkov iz strežnika. Ko se komponenta naloži, se izvede zahteva GET na strežnik za pridobitev podatkov o obiskanih trgovinah uporabnika.
+
+#### Uporaba
+Komponenta **UserStats** se lahko uporabi za prikaz statistike obiskanih trgovin uporabnika. To je koristno za uporabnike, ki želijo spremljati svoje obiske trgovin.
+
+### App.js:
+
+#### Opis
+Komponenta **App** v React-u je glavna komponenta, ki upravlja z usmerjanjem in kontekstom uporabnika v aplikaciji. Oblikovana je kot usmerjevalnik, ki določa, katera komponenta se prikaže glede na trenutno pot v brskalniku.
+
+#### Kontekst
+- **UserContext**: Kontekst, ki se uporablja za shranjevanje in posodabljanje podatkov o trenutno prijavljenem uporabniku.
+- **JwtTokenContext**: Kontekst, ki se uporablja za shranjevanje in posodabljanje JWT žetona za avtentikacijo.
+- **AdminContext**: Kontekst, ki se uporablja za shranjevanje in posodabljanje stanja, ali je trenutni uporabnik administrator.
+
+#### Usmerjanje
+Komponenta **App** uporablja knjižnico `react-router-dom` za usmerjanje med različnimi komponentami v aplikaciji. Vsaka pot je povezana z določeno komponento, ki se prikaže, ko je pot v brskalniku enaka tej poti.
+
+#### Uporaba
+Komponenta **App** je glavna komponenta, ki se uporablja za zagon aplikacije. Vse ostale komponente so otroške komponente te komponente. Poleg tega komponenta **App** upravlja s kontekstom uporabnika, kar omogoča dostop do podatkov o uporabniku v vseh komponentah aplikacije.
+
+### index.css:
+
+#### Opis
+Datoteka **index.css** vsebuje globalne stile za celotno aplikacijo. Stili, definirani v tej datoteki, se uporabljajo po vsej aplikaciji, kar omogoča enotno oblikovanje in izgled.
+
+#### Glavne Stilske Definicije
+- **body**: Določa osnovne stile za telo dokumenta, vključno s pisavo, obrobo in gladenjem pisave.
+- **code**: Določa stile za prikazovanje kode.
+- **img**: Določa stile za slike.
+- **.card**: Določa stile za kartice.
+...
+
+#### Uporaba
+Stili v datoteki `index.css` se uporabljajo po vsej aplikaciji za zagotavljanje enotnega oblikovanja in izgleda. Če želite spremeniti globalne stile, lahko to storite v tej datoteki.
