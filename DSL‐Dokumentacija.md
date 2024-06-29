@@ -133,3 +133,13 @@ Metoda `getAllTokens` generira vse simbole iz vhodnega toka. Kliče `getToken` v
 
 Datoteka `Scanner.kt` je ključni del projekta, saj implementira logiko za generiranje tokov simbolov, ki so nato analizirani in obdelani v drugih delih projekta. S kombinacijo metod za generiranje posameznih simbolov in celotnega toka simbolov ter uporabo DFA, scanner zagotavlja natančno in učinkovito pretvorbo vhodnega toka v simbole.
 
+# Zaključek
+
+Projekt DSL, implementiran v Kotlinu, vključuje tri ključne komponente: `Automaton.kt`, `Parser.kt` in `Scanner.kt`. Vsaka od teh datotek ima specifično vlogo pri obdelavi vhodnih podatkov in pretvorbi teh podatkov v strukturo, ki jo lahko uporablja programska oprema.
+
+- **Datoteka `Automaton.kt`**: Zagotavlja implementacijo determinističnega končnega avtomata (DFA), ki definira stanja, abecedo, prehodne funkcije in simbole. Uporablja se za obdelavo vhodnih simbolov in določanje ustreznih prehodov med stanji.
+
+- **Datoteka `Parser.kt`**: Implementira parser, ki analizira tokene generirane s strani avtomata in gradi abstraktno sintaktično drevo (AST). Parser vključuje metode za parsiranje različnih konstruktov in izrazov v jeziku, kar omogoča gradnjo natančne sintaktične strukture vhodnih podatkov.
+
+- **Datoteka `Scanner.kt`**: Implementira scanner, ki uporablja DFA za generiranje tokov simbolov iz vhodnega toka. Scanner pretvori vhodni tok v posamezne simbole, ki jih parser nato analizira in obdela.
+
