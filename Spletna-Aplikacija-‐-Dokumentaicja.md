@@ -8,16 +8,23 @@ Spletna Aplikacija je razdeljena na back end in front end.
 Back end aplikacije vsebuje logiko za obdelavo podatkov in upravljanje z njimi. Glavne komponente vključujejo:
 
 Routers (Usmerjevalniki): Definirajo poti (endpoints), preko katerih se front end aplikacija povezuje z back endom. Usmerjajo zahteve na ustrezne kontrolerje.
+
 Models (Modeli): Opredeljujejo strukturo podatkov in shemo za shranjevanje v podatkovno bazo ali drugo shrambo podatkov.
+
 Controllers (Kontrolerji): Vsebujejo poslovno logiko aplikacije. Obdelujejo zahteve od usmerjevalnikov, komunicirajo z modeli za dostop do podatkov in vračajo ustrezne odgovore.
+
 #### Front End (React)
 
 Front end aplikacije je razvit v Reactu, JavaScript knjižnici za gradnjo uporabniških vmesnikov. Vključuje naslednje komponente:
 
 Komponente Reacta: Definirajo delčke uporabniškega vmesnika, kot so gumbi, obrazci, sezname itd.
+
 HTML: Struktura strani, generirana dinamično s pomočjo React komponent.
+
 CSS: Stilizacija komponent, ki določa izgled in postavitev elementov na strani.
+
 JavaScript: Omogoča dinamično interakcijo z uporabnikom in komunikacijo z back endom preko API klicev.
+
 React omogoča dinamično interakcijo z uporabnikom in posodabljanje vsebine brez potrebe po polnem ponovnem nalaganju strani. Komunicira z back endom preko API klicev, da pridobi in pošlje podatke, ki jih prikaže uporabniku.
 
 ## Back End
