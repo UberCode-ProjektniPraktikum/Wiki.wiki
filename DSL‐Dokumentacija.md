@@ -99,3 +99,37 @@ Te metode so uporabljene za preverjanje simbolov in lexemov ter za pridobivanje 
 ## Zaključek
 
 Datoteka `Parser.kt` je ključni del projekta, saj implementira logiko parsiranja, ki je uporabljena za analizo in obdelavo vhodnih podatkov. S kombinacijo metod za parsiranje konstruktov in izrazov ter pomožnih metod, parser gradi abstraktno sintaktično drevo (AST), ki predstavlja strukturo vhodnega jezika.
+
+# Scanner v Kotlinu
+
+Ta projekt vsebuje implementacijo razreda Scanner (`Scanner.kt`), ki uporablja deterministični končni avtomat (DFA) za generiranje tokov simbolov iz vhodnega toka.
+
+## Pregled
+
+Scanner je odgovoren za pretvorbo vhodnega toka v tok simbolov, ki jih lahko analizira parser. Uporablja DFA za določanje simbolov, ki ustrezajo vhodnemu toku.
+
+### Glavne Komponente
+
+1. **Razred Scanner**: Ta razred je glavni del datoteke. Vsebuje metode za generiranje tokov simbolov iz vhodnega toka.
+2. **Metoda `getToken`**: Ta metoda generira naslednji simbol iz vhodnega toka. Uporablja DFA za določanje, kateri simbol ustreza naslednjemu delu vhodnega toka.
+3. **Metoda `getAllTokens`**: Ta metoda generira vse simbole iz vhodnega toka. Kliče `getToken` v zanki, dokler ne doseže konca vhodnega toka.
+4. **Zasebne spremenljivke**: Te spremenljivke vključujejo `automaton`, ki je instanca DFA, in `stream`, ki je vhodni tok, iz katerega se generirajo simboli.
+
+## Komponente
+
+### Razred Scanner
+
+Razred `Scanner` je osrednji del datoteke in vsebuje glavno logiko za generiranje tokov simbolov iz vhodnega toka. Ta razred uporablja DFA za identifikacijo in generiranje simbolov.
+
+### Metoda getToken
+
+Metoda `getToken` generira naslednji simbol iz vhodnega toka. Uporablja DFA za določanje, kateri simbol ustreza naslednjemu delu vhodnega toka. To je ključna metoda za pretvorbo vhodnega toka v posamezne simbole.
+
+### Metoda getAllTokens
+
+Metoda `getAllTokens` generira vse simbole iz vhodnega toka. Kliče `getToken` v zanki, dokler ne doseže konca vhodnega toka. Ta metoda zagotavlja celoten tok simbolov, ki jih parser potrebuje za nadaljnjo analizo.
+
+## Zaključek
+
+Datoteka `Scanner.kt` je ključni del projekta, saj implementira logiko za generiranje tokov simbolov, ki so nato analizirani in obdelani v drugih delih projekta. S kombinacijo metod za generiranje posameznih simbolov in celotnega toka simbolov ter uporabo DFA, scanner zagotavlja natančno in učinkovito pretvorbo vhodnega toka v simbole.
+
