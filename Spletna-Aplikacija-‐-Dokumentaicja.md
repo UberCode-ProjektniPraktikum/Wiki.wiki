@@ -649,7 +649,7 @@ Datoteka **index.css** vsebuje globalne stile za celotno aplikacijo. Stili, defi
 - **code**: Določa stile za prikazovanje kode.
 - **img**: Določa stile za slike.
 - **.card**: Določa stile za kartice.
-...
+- ...
 
 #### Uporaba
 Stili v datoteki `index.css` se uporabljajo po vsej aplikaciji za zagotavljanje enotnega oblikovanja in izgleda. Če želite spremeniti globalne stile, lahko to storite v tej datoteki.
