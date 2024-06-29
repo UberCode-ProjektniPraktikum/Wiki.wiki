@@ -31,6 +31,27 @@ React omogoča dinamično interakcijo z uporabnikom in posodabljanje vsebine bre
 
 ## Front End
 
-#### AddBranchOffice.js
+#### AddBranchOffice.js:
+
+AddBranchOffice je komponenta v Reactu, ki omogoča uporabniku, da doda novo podružnico v aplikacijo. Komponenta je oblikovana kot obrazec, ki sprejme različne podatke o podružnici, vključno z imenom, lokacijo, telefonsko številko, prodajalcem, naslovom, delovnim časom in datumi, ko je podružnica zaprta.
+Podrobnosti o posameznih poljih: 
+ 
+name: Ime podružnice.
+
+locationType: Tip lokacije, privzeto nastavljeno na 'Point'.
+
+latitude in longitude: Koordinate lokacije podružnice.
+
+phoneNumber: Telefonska številka podružnice.
+
+seller: Prodajalec, ki je povezan s to podružnico.
+
+address: Naslov podružnice.
+
+workingHours: Delovni čas podružnice za vsak dan v tednu.
+
+closedDates: Datumi, ko je podružnica zaprta.
+
+Ko uporabnik izpolni obrazec in ga pošlje, se podatki o novi podružnici pošljejo na strežnik preko HTTP zahteve POST. Če je zahteva uspešna, se obrazec ponastavi in uporabniku se prikaže obvestilo o uspešnem shranjevanju podružnice.
 
 
