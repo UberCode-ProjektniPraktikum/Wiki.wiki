@@ -62,7 +62,7 @@ Zaradi tega boste primorani izvajati poizvedbe na naš zaledni del, kot navadni 
 4. Zaženite datoteko `Main.kt`.
 # Ključni primeri uporabe
 
-Ključni primeri uporabe so opisani v [ključnih funkcionalnostih]().\
+Ključni primeri uporabe so opisani v [ključnih funkcionalnostih](https://github.com/UberCode-ProjektniPraktikum/Wiki/wiki/Namizna-Aplikacija#klju%C4%8Dne-funkcionalnosti).\
 Postopek kako jih izvesti pa je razviden v tem videoposnetku uporabe našega grafičnega vmesnika.
 [Posnetek 2024-06-10 080824.zip](https://github.com/user-attachments/files/16044184/Posnetek.2024-06-10.080824.zip)\
 Zaradi omejitev velikosti je bil videoposnetek stisnjen v `.zip` datoteko.
