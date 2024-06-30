@@ -99,6 +99,6 @@ Program pretvori naslove v geolokacije z uporabo Google-ovega Geolocation API. P
 2. **Node.js in npm** za Tuš scraper in program za pretvorbo naslovov v geolokacije.
 3. **Internetna povezava** za dostop do spletnih strani in API-jev.
 4. **Prostor na disku** za shranjevanje JSON datotek z podatki o poslovalnicah in njihovih geolokacijah.
-5. Priporocena je uporaba IntelliJ IDEA IDE-ja za kotlin in uporaba vscode ali WebStrom IDE-ja za node.js
+5. Priporocena je uporaba **IntelliJ IDEA** IDE-ja za kotlin in uporaba **vscode ali WebStrom** IDE-ja za node.js
 
 
