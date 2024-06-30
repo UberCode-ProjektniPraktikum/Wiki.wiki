@@ -8,7 +8,7 @@ Namen projekta ScraperjiLokacij je pridobivanje in obdelava podatkov o poslovaln
 
 ### Skupine uporabnikov
 
-Projekt je namenjen razvijalcem in podatkovnim analitikom, ki potrebujejo avtomatizirano zbiranje podatkov o lokacijah poslovalnic za nadaljnjo analizo ali prikaz na zemljevidih. Uporabniki lahko prilagodijo in uporabljajo scraperje glede na svoje specifične potrebe ter integrirajo zbrane podatke v svoje sisteme.
+Projekt je namenjen razvijalcem, ki potrebujejo avtomatizirano zbiranje podatkov o lokacijah poslovalnic za nadaljnjo analizo in prikaz na zemljevidih.
 
 ### Potrebe uporabnikov
 
