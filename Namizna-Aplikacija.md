@@ -18,6 +18,8 @@ Aplikacija je namenjena za `administratorje podatkovne baze`, vendar lahko ti zn
 
 ## 2. Opis rešitve
 
+Grafični vmesnik je napisan v programskem jeziku [Kotlin](https://kotlinlang.org). Za grafične gradnike smo uporabili [Compose for Desktop](https://www.jetbrains.com/lp/compose-multiplatform/). Za namene povezovanja na zaledni del naše spletne storitve smo uporabili [okHttp](https://square.github.io/okhttp/) knjižnico. Za generiranje namišljenih podatkov pa [kotlin-faker](https://github.com/serpro69/kotlin-faker) knjižnico.
+Prav tako naša rešitev, temelji na pretvorbi podatkov v/iz `.json` formata. Za ta namen smo uporabili knjižnico [kotlinx.serialization](https://github.com/Kotlin/kotlinx.serialization).
 
 ## 3. Funkcionalne zahteve projekta
    1. #### Ključne funkcionalnosti
