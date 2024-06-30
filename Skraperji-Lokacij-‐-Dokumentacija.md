@@ -1,6 +1,6 @@
 # ScraperjiLokacij Dokumentacija
 
-## 0. Predstavitev projekta ScraperjiLokacij
+## 1. Predstavitev projekta ScraperjiLokacij
 
 ### Namen projekta
 
@@ -14,11 +14,13 @@ Projekt je namenjen razvijalcem in podatkovnim analitikom, ki potrebujejo avtoma
 
 Projekt omogoča avtomatizirano zbiranje, shranjevanje in obdelavo podatkov o poslovalnicah, kar olajša delo uporabnikom, ki potrebujejo natančne in ažurne podatke o lokacijah trgovin. Skripte omogočajo enostavno pridobivanje podatkov ter njihovo pretvorbo v uporabno obliko za analizo ali vizualizacijo.
 
-## 1. Funkcionalne zahteve projekta
+## 2. Opis rešitve
 
-### 1.1. Jager Scraper Lokacij Poslovalnic
+## 3. Funkcionalne zahteve projekta
 
-Scraper pridobi podatke o poslovalnicah trgovine Jager iz [spletne strani](https://www.trgovinejager.com/Poslovalnice/). Program je napisan v Kotlinu in uporablja knjižnico skrape{it} za pridobivanje podatkov.
+### 3.1. Jager Scraper Lokacij Poslovalnic
+
+Scraper pridobi podatke o poslovalnicah trgovine Jager iz [spletne strani](https://www.trgovinejager.com/Poslovalnice/). Program je napisan v Kotlinu in uporablja knjižnico skrape{it} za pridobivanje podatkov. Med samim izvajanjem skripte se podatki o poslovalnicah shranijo v datoteko ime-poslovalnice.json, katera se shrani v direktorij Locations.
 
 #### Navodila za uporabo:
 1. Namestite in vzpostavite Kotlin okolje.
@@ -35,9 +37,9 @@ Scraper pridobi podatke o poslovalnicah trgovine Jager iz [spletne strani](https
 4. Podatki se shranijo v JSON datoteko z imenom `ime-poslovalnice.json`.
 5. Datoteke se shranijo v direktorij `Locations`.
 
-### 1.2. Mercator Scraper Lokacij Poslovalnic
+### 3.2. Mercator Scraper Lokacij Poslovalnic
 
-Scraper pridobi podatke o poslovalnicah trgovine Mercator iz [spletne strani ena](https://www.mercator.si/sitemap.xml/sitemap/Store/1) in [spletne strani dva](https://www.mercator.si/sitemap.xml/sitemap/Store/2). Program je napisan v Kotlinu in uporablja knjižnico skrape{it} za pridobivanje podatkov.
+Scraper pridobi podatke o poslovalnicah trgovine Mercator iz [spletne strani ena](https://www.mercator.si/sitemap.xml/sitemap/Store/1) in [spletne strani dva](https://www.mercator.si/sitemap.xml/sitemap/Store/2). Program je napisan v Kotlinu in uporablja knjižnico skrape{it} za pridobivanje podatkov. Med samim izvajanjem skripte se podatki o poslovalnicah shranijo v datoteko ime-poslovalnice.json, katera se shrani v direktorij Locations.
 
 #### Navodila za uporabo:
 1. Namestite in vzpostavite Kotlin okolje.
@@ -53,9 +55,9 @@ Scraper pridobi podatke o poslovalnicah trgovine Mercator iz [spletne strani ena
 3. Podatki se shranijo v JSON datoteko z imenom `ime-poslovalnice.json`.
 4. Datoteke se shranijo v direktorij `Locations`.
 
-### 1.3. Tuš Scraper Lokacij Poslovalnic
+### 3.3. Tuš Scraper Lokacij Poslovalnic
 
-Scraper pridobi podatke o poslovalnicah trgovine Tuš iz [spletne strani](https://www.tus.si/poslovalnice/). Program je napisan v JavaScriptu in uporablja knjižnico Puppeteer za pridobivanje podatkov.
+Scraper pridobi podatke o poslovalnicah trgovine Tuš iz [spletne strani](https://www.tus.si/poslovalnice/). Program je napisan v JavaScriptu in uporablja knjižnico Puppeteer za pridobivanje podatkov. Med samim izvajanjem skripte se podatki o poslovalnicah shranijo v datoteko ime-poslovalnice.json, katera se shrani v direktorij Locations.
 
 #### Navodila za uporabo:
 1. Namestite Node.js in npm.
@@ -73,7 +75,7 @@ Scraper pridobi podatke o poslovalnicah trgovine Tuš iz [spletne strani](https:
 4. Podatki se shranijo v JSON datoteko z imenom `ime-poslovalnice.json`.
 5. Datoteke se shranijo v direktorij `Locations`.
 
-### 1.4. Program za Pretvorbo Naslovov v Geolokacije
+### 3.4. Program za Pretvorbo Naslovov v Geolokacije
 
 Program pretvori naslove v geolokacije z uporabo Google-ovega Geolocation API. Prebere datoteke, ki jih generirajo scraperji, in za vsako poslovalnico pridobi naslov ter ga pretvori v geolokacijo.
 
@@ -90,10 +92,3 @@ Program pretvori naslove v geolokacije z uporabo Google-ovega Geolocation API. P
 2. Pridobi naslov za vsako poslovalnico in ga pretvori v geolokacijo.
 3. Geolokacija se shrani v datoteko z imenom `ime-poslovalnice.json` v direktoriju `GeoLocations`, ki vsebuje dodaten atribut `geolocation` (latitude in longitude).
 4. Program obdeluje vse poslovalnice in pridobi njihove geolokacije.
-
-## 2. Sistemske zahteve
-
-1. **Kotlin okolje** za Jager in Mercator scraperje.
-2. **Node.js in npm** za Tuš scraper in program za pretvorbo naslovov v geolokacije.
-3. **Internetna povezava** za dostop do spletnih strani in API-jev.
-4. **Prostor na disku** za shranjevanje JSON datotek z podatki o poslovalnicah in njihovih geolokacijah.
