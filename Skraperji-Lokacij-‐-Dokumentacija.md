@@ -16,6 +16,8 @@ Projekt omogoča avtomatizirano zbiranje, shranjevanje in obdelavo podatkov o po
 
 ## 2. Opis rešitve
 
+Projekt ScraperjiLokacij vključuje več skript za pridobivanje podatkov o poslovalnicah različnih trgovin in njihovo pretvorbo v geolokacije. Vsak scraper je specializiran za določeno trgovino in je napisan v jeziku, ki najbolje ustreza specifičnim zahtevam spletne strani, s katere pridobiva podatke. Projekt zagotavlja enostavno integracijo in uporabo teh podatkov za nadaljnjo analizo ali vizualizacijo.
+
 ## 3. Funkcionalne zahteve projekta
 
 ### 3.1. Jager Scraper Lokacij Poslovalnic
