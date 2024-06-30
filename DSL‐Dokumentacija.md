@@ -1,10 +1,30 @@
-# DSL (Domain Specific Language), se nahaja v repozatoriju [DSL](https://github.com/UberCode-ProjektniPraktikum/DSL)
+# DSL Dokumentacija
 
-## Deterministični Končni Avtomat (DFA) v Kotlinu
+## 1. Predstavitev projekta DSL
+
+### Namen projekta
+
+Namen projekta DSL (Domain Specific Language) je razvoj in implementacija domensko specifičnega jezika, ki omogoča analizo in obdelavo vhodnih podatkov. Projekt vključuje deterministični končni avtomat (DFA), parser in scanner, implementirane v Kotlinu, za učinkovito obdelavo simbolov in gradnjo abstraktnega sintaktičnega drevesa (AST).
+
+### Skupine uporabnikov
+
+Projekt je namenjen razvijalcem, ki potrebujejo orodja za analizo, obdelavo in pretvorbo vhodnih podatkov v strukturirano obliko za nadaljnjo obdelavo v programskih rešitvah.
+
+### Potrebe uporabnikov
+
+Projekt omogoča uporabnikom avtomatizirano analizo in obdelavo vhodnih podatkov ter njihovo pretvorbo v AST. To olajša delo razvijalcem, ki potrebujejo natančne in učinkovite rešitve za obdelavo simbolov in strukturo podatkov.
+
+## 2. Opis rešitve
+
+Rešitev temelji na treh glavnih komponentah: deterministični končni avtomat (DFA), parser in scanner, vsi implementirani v Kotlinu. DFA definira stanja in prehode med njimi, parser gradi AST iz vhodnih simbolov, scanner pa generira tok simbolov iz vhodnega toka.
+
+## 3. Funkcionalne zahteve projekta
+
+### 3.1. Deterministični Končni Avtomat (DFA) v Kotlinu
 
 Datoteka `Automaton.kt` je osrednja komponenta tega projekta.
 
-### Pregled
+#### Pregled
 
 DFA je definiran z množico stanj, abecedo, začetnim stanjem in množico končnih stanj. Stanja in abeceda v tej datoteki so predstavljeni kot obsegi števil.
 
@@ -33,11 +53,11 @@ Za uporabo DFA ustvarite instanco razreda `Automaton` in jo inicializirajte z us
 
 Datoteka `Automaton.kt` zagotavlja celovito implementacijo DFA v Kotlinu. Z definiranjem stanj, prehodov in simbolov, ta DFA lahko obdeluje različne vhode in določi ustrezne akcije na podlagi prehodov stanj. Pomožne funkcije poenostavijo nastavitev in konfiguracijo DFA, kar omogoča enostavno razširitev in prilagoditev po potrebi.
 
-## Parser v Kotlinu
+### 3.2. Parser v Kotlinu
 
 Ta projekt vsebuje implementacijo parserja `Parser.kt`, ki analizira tokene, ki jih generira avtomat, in gradi abstraktno sintaktično drevo (AST).
 
-### Pregled
+#### Pregled
 
 Parser je odgovoren za analizo tokov vhodnih simbolov in gradnjo ustrezne strukture AST, ki predstavlja sintaktično strukturo vhodnega jezika.
 
@@ -100,11 +120,11 @@ Te metode so uporabljene za preverjanje simbolov in lexemov ter za pridobivanje 
 
 Datoteka `Parser.kt` je ključni del projekta, saj implementira logiko parsiranja, ki je uporabljena za analizo in obdelavo vhodnih podatkov. S kombinacijo metod za parsiranje konstruktov in izrazov ter pomožnih metod, parser gradi abstraktno sintaktično drevo (AST), ki predstavlja strukturo vhodnega jezika.
 
-## Scanner v Kotlinu
+### 3.3. Scanner v Kotlinu
 
 Ta projekt vsebuje implementacijo razreda Scanner (`Scanner.kt`), ki uporablja deterministični končni avtomat (DFA) za generiranje tokov simbolov iz vhodnega toka.
 
-### Pregled
+#### Pregled
 
 Scanner je odgovoren za pretvorbo vhodnega toka v tok simbolov, ki jih lahko analizira parser. Uporablja DFA za določanje simbolov, ki ustrezajo vhodnemu toku.
 
@@ -133,13 +153,17 @@ Metoda `getAllTokens` generira vse simbole iz vhodnega toka. Kliče `getToken` v
 
 Datoteka `Scanner.kt` je ključni del projekta, saj implementira logiko za generiranje tokov simbolov, ki so nato analizirani in obdelani v drugih delih projekta. S kombinacijo metod za generiranje posameznih simbolov in celotnega toka simbolov ter uporabo DFA, scanner zagotavlja natančno in učinkovito pretvorbo vhodnega toka v simbole.
 
+### 3.5. Sistemske zahteve
+
+1. **Kotlin okolje** priporocena je uporaba **IntelliJ IDEA** IDE-ja.
+2. **Build orodje**: Gradle
+
 # Zaključek
 
-Projekt DSL, implementiran v Kotlinu, vključuje tri ključne komponente: `Automaton.kt`, `Parser.kt` in `Scanner.kt`. Vsaka od teh datotek ima specifično vlogo pri obdelavi vhodnih podatkov in pretvorbi teh podatkov v strukturo, ki jo lahko uporablja programska oprema.
+Projekt DSL, implementiran v Kotlinu, vključuje tri ključne komponente: `Automaton.kt`, `Parser.kt` in `Scanner.kt`. Vsaka od teh datotek ima specifično vlogo pri obdelavi vhodnih podatkov in pretvorbi teh podatkov v strukturirano obliko za nadaljnjo obdelavo v programskih rešitvah.
 
 - **Datoteka `Automaton.kt`**: Zagotavlja implementacijo determinističnega končnega avtomata (DFA), ki definira stanja, abecedo, prehodne funkcije in simbole. Uporablja se za obdelavo vhodnih simbolov in določanje ustreznih prehodov med stanji.
 
 - **Datoteka `Parser.kt`**: Implementira parser, ki analizira tokene generirane s strani avtomata in gradi abstraktno sintaktično drevo (AST). Parser vključuje metode za parsiranje različnih konstruktov in izrazov v jeziku, kar omogoča gradnjo natančne sintaktične strukture vhodnih podatkov.
 
 - **Datoteka `Scanner.kt`**: Implementira scanner, ki uporablja DFA za generiranje tokov simbolov iz vhodnega toka. Scanner pretvori vhodni tok v posamezne simbole, ki jih parser nato analizira in obdela.
-
