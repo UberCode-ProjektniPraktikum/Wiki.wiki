@@ -61,10 +61,51 @@ Registracija na našo spletno storitev je na voljo na tej povezavi [registracija
 Podatki o prijavi administratorja pa so zaupne narave in so zato interni.
 Zaradi tega boste primorani izvajati poizvedbe na naš zaledni del, kot navadni uporabnik naše spletne storitve.
 
-4. Zaženite datoteko `Main.kt`.
+4. Zaženite datoteko `Main.kt`. Pojavilo se bo okno z grafičnim vmesnikom. Za informacije o navigiranju in uporabi vmesnika glejte naslednjo točko.
+
 # Ključni primeri uporabe
 
-Ključni primeri uporabe so opisani v [ključnih funkcionalnostih](https://github.com/UberCode-ProjektniPraktikum/Wiki/wiki/Namizna-Aplikacija#klju%C4%8Dne-funkcionalnosti).\
-Postopek kako jih izvesti pa je razviden v tem videoposnetku uporabe našega grafičnega vmesnika.
-[namizna-aplikacija-video.zip](https://github.com/user-attachments/files/16044184/Posnetek.2024-06-10.080824.zip)\
+Vsi primeri uporabe našega vmesnika so našteti v [ključnih funkcionalnostih](https://github.com/UberCode-ProjektniPraktikum/Wiki/wiki/Namizna-Aplikacija#klju%C4%8Dne-funkcionalnosti).
+
+Pet najpogostejših načinov uporabe pa so:
+
+1. #### Pregled podatkov določene kolekcije v podatkovni bazi
+
+Po zagonu datoteke `Main.kt` se bo prikazalo okno našega grafičnega vmesnika. Privzeto se prikaže zavihek Credits and Info. Če želite pogledati podatke v kolekciji podatkovne baze morate samo klikniti s svojo miško na enega izmed gumbov v stranski vrstici. Na voljo so kolekcije Items, Custom Items, Users, Shopping Lists, Sellers in Branch Offices. Ko ste na željeni kolekciji se bo vam privzeto pokazal zmanjšan obseg podatkov za določen vnos v kolekciji. Poln pogled na en vnos lahko dosežete s klikom na dan vnos.
+
+<img src="https://github.com/UberCode-ProjektniPraktikum/Wiki/assets/149892259/0334a417-9f9b-4260-b98c-ef798c4741ed" alt="Prikaz podatkov v kolekciji Branch Offices" width="900" />
+
+2. #### Selektivno urejanje podatkov
+
+Najprej se pomaknemo na zavihek željene kolekcije podatkov. Sledite navodilov v točki [Pregled podatkov]().\
+Po tem ko ste na željenem zavihku poiščeti vnos, ki ga želite urediti. To lahko naredite preko uporabe drsnega traka na skrajnem desnem robu okna ali pa preko uporabe srednjega gumba na miški. Podobno kot pri pregledu podatkov morate tukaj klikniti na dan vnos, da se vam prikaže poln pogled za dan vnos. V polnem pogledu boste desno spodaj zasledili ikono peresa. Ob kliku na ikono, se vam bodo prikazala vnosna polja za vse podatke danega vnosa. S pomočjo vnašanja podatkov v vnosna polja boste spremenili podatke danega vnosa, ki ga urejate. Spremembe, ki ste jih naredili pa morate potrditi s klikom na gumb Save, ki se prikaže levo spodaj, ko urejate določen vnos.
+
+<img src="https://github.com/UberCode-ProjektniPraktikum/Wiki/assets/149892259/25f1053d-75dc-4820-a8a0-0be6ef40c7be" alt="Prikaz vnosnih polj ob urejanju določenega vnosa v kolekciji Branch Offices" width="400" />
+
+3. #### Pridobivanje podatkov preko scraperjev
+
+Grafični vmesnik nam pri tej točki ponuja dva scraperja.
+#### Scraper lokacij
+Če želimo pridobiti podatke o lokacijah poslovalnic moramo kliknit na gumb Kotlin Scraper. Ob kliku na gumb se takoj začne izvajat sam scraper. Po približno nekaj sekundah se nam prikažejo vse pridobljene lokacije poslovalnic.
+
+<img src="https://github.com/UberCode-ProjektniPraktikum/Wiki/assets/149892259/c7d98080-8e3c-4b07-9abb-cf19ad75437c" alt="Kotlin Scraper" width="900" />
+
+#### Scraper izdelkov
+Podatke o izdelkih pa pridobimo preko klika gumba JavaScript Scraper v stranski vrstici. Ob kliku na gumb se nam prikaže vnosno polje, v katero podamo željeno število izdelkov, ki jih naj pridobi scraper. Po vnosu številke moramo klikniti na gumb Scrape, da zaženemo ta scraper. Podobno kot pri prejšnjem scraperju se nam tudi tu prikaže list vseh pridobljenih izdelkov.
+
+<img src="https://github.com/UberCode-ProjektniPraktikum/Wiki/assets/149892259/6820a271-f230-4230-9eb3-23eb37035e96" alt="JavaScript Scraper" width="600" />
+
+4. #### Dodajanje podatkov
+
+Administrator lahko podatke vnaša v podatkovno bazo preko vmesnika na dva načina. Prvi je preko uporabe scraperjev, glej točko [3. Pridobivanje podatkov](), drugi način pa je preko uporabe generatorja namišljenih podatkov, glej točko [5. Generiranje podatkov](). Ne glede na to za kateri način se odloči administrator se shranjevanje novih podatkov izvede podobno, kot urejanje podatkov, preko klika gumba Save, glej točko [2. Urejanje podatkov]().
+
+5. #### Generiranje namišljenih podatkov
+
+Za generiranje naključnih podatkov mora uporabnik klikniti na gumb Faker v stranski vrstici. Ob kliku na gumb se mu prikaže zavihek za delo s fakerjem. Uporabnik mora samo vnesti število in tip podatkov, ki jih želi generirati. Po vnosu obojega mora še samo klikniti na gumb Generate Data. Po kliku na gumb se mu bo prikazal list namišljenih podatkov. Te lahko pregleda, ureja in vnaša v podatkovno bazo enako kot razloženo v prejšnjih točkah.
+
+<img src="https://github.com/UberCode-ProjektniPraktikum/Wiki/assets/149892259/61acc5d6-f830-4cbb-ba97-4240adda37f1" alt="Generiranje podatkov za uporabnike" width="900" />
+
+# Videoposnetek uporabe
+Za dodatne informacije o uporabi grafičnega vmesnika dodajamo tudi videoposnetek same uporabe
+[namizna-aplikacija-video.zip](https://github.com/user-attachments/files/16044184/Posnetek.2024-06-10.080824.zip).\
 Zaradi omejitev velikosti je bil videoposnetek stisnjen v `.zip` datoteko.
