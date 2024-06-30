@@ -77,7 +77,7 @@ Po zagonu datoteke `Main.kt` se bo prikazalo okno našega grafičnega vmesnika. 
 
 2. #### Selektivno urejanje podatkov
 
-Najprej se pomaknemo na zavihek željene kolekcije podatkov. Sledite navodilov v točki [Pregled podatkov]().\
+Najprej se pomaknemo na zavihek željene kolekcije podatkov. Sledite navodilov v točki [Pregled podatkov](https://github.com/UberCode-ProjektniPraktikum/Wiki/wiki/Namizna-Aplikacija#pregled-podatkov-dolo%C4%8Dene-kolekcije-v-podatkovni-bazi).\
 Po tem ko ste na željenem zavihku poiščeti vnos, ki ga želite urediti. To lahko naredite preko uporabe drsnega traka na skrajnem desnem robu okna ali pa preko uporabe srednjega gumba na miški. Podobno kot pri pregledu podatkov morate tukaj klikniti na dan vnos, da se vam prikaže poln pogled za dan vnos. V polnem pogledu boste desno spodaj zasledili ikono peresa. Ob kliku na ikono, se vam bodo prikazala vnosna polja za vse podatke danega vnosa. S pomočjo vnašanja podatkov v vnosna polja boste spremenili podatke danega vnosa, ki ga urejate. Spremembe, ki ste jih naredili pa morate potrditi s klikom na gumb Save, ki se prikaže levo spodaj, ko urejate določen vnos.
 
 <img src="https://github.com/UberCode-ProjektniPraktikum/Wiki/assets/149892259/25f1053d-75dc-4820-a8a0-0be6ef40c7be" alt="Prikaz vnosnih polj ob urejanju določenega vnosa v kolekciji Branch Offices" width="400" />
@@ -97,7 +97,7 @@ Podatke o izdelkih pa pridobimo preko klika gumba JavaScript Scraper v stranski 
 
 4. #### Dodajanje podatkov
 
-Administrator lahko podatke vnaša v podatkovno bazo preko vmesnika na dva načina. Prvi je preko uporabe scraperjev, glej točko [3. Pridobivanje podatkov](), drugi način pa je preko uporabe generatorja namišljenih podatkov, glej točko [5. Generiranje podatkov](). Ne glede na to za kateri način se odloči administrator se shranjevanje novih podatkov izvede podobno, kot urejanje podatkov, preko klika gumba Save, glej točko [2. Urejanje podatkov]().
+Administrator lahko podatke vnaša v podatkovno bazo preko vmesnika na dva načina. Prvi je preko uporabe scraperjev, glej točko [3. Pridobivanje podatkov](https://github.com/UberCode-ProjektniPraktikum/Wiki/wiki/Namizna-Aplikacija#pridobivanje-podatkov-preko-scraperjev), drugi način pa je preko uporabe generatorja namišljenih podatkov, glej točko [5. Generiranje podatkov](https://github.com/UberCode-ProjektniPraktikum/Wiki/wiki/Namizna-Aplikacija#generiranje-nami%C5%A1ljenih-podatkov). Ne glede na to za kateri način se odloči administrator se shranjevanje novih podatkov izvede podobno, kot urejanje podatkov, preko klika gumba Save, glej točko [2. Urejanje podatkov](https://github.com/UberCode-ProjektniPraktikum/Wiki/wiki/Namizna-Aplikacija#selektivno-urejanje-podatkov).
 
 5. #### Generiranje namišljenih podatkov
 
