@@ -675,3 +675,271 @@ Datoteka **index.css** vsebuje globalne stile za celotno aplikacijo. Stili, defi
 
 ##### Uporaba
 Stili v datoteki `index.css` se uporabljajo po vsej aplikaciji za zagotavljanje enotnega oblikovanja in izgleda. Če želite spremeniti globalne stile, lahko to storite v tej datoteki.
+
+### 2. Backend
+
+#### 2.1 Modeli
+
+1. **User Model**
+   - Predstavlja uporabnika v aplikaciji. Vsebuje podatke, kot so uporabniško ime, geslo (ki je šifrirano z bcrypt), e-pošta, slika profila in popustne kartice. Vključuje metodo za avtentikacijo uporabnika.
+
+2. **Shopping List Model**
+   - Predstavlja seznam nakupov. Vsebuje podatke, kot so ime, ustvaril, deljeno z, EAN kode, datum ustvarjanja in datum spremembe.
+
+3. **Seller Model**
+   - Predstavlja prodajalca. Vsebuje podatke, kot so ime, telefonska številka, e-pošta, poslovalnice in izdelki.
+
+4. **Item Model**
+   - Predstavlja izdelek. Vsebuje podatke, kot so ime, kategorija, EAN, slika, cena, cena na enoto, enota, masa, znamka, na zalogi, prodajalec, popusti in zgodovina cen.
+
+5. **Discount Item Model**
+   - Predstavlja izdelek s popustom. Vsebuje podatke, kot so ime popusta, EAN, cena, znižana cena, velikost popusta, veljaven od, veljaven do, popustna kartica, prodajalec in izdelek.
+
+6. **Discount Card Model**
+   - Predstavlja popustno kartico. Vsebuje podatke, kot so ime, ima številko, prodajalec, uporabnik in številka kartice.
+
+7. **Custom Item Model**
+   - Predstavlja prilagojen izdelek. Vsebuje podatke, kot so ime, opis, znamka in prodajalec.
+
+8. **Branch Office Model**
+   - Predstavlja poslovalnico. Vsebuje podatke, kot so ime, lokacija, telefonska številka, zaprti datumi, delovni čas, prodajalec in naslov.
+
+#### 2.2 Routes
+
+1. **Branch Office Routes**
+   - Omogoča CRUD operacije za poslovalnice.
+   - Vključuje poti za pridobivanje seznamov poslovalnic, pridobivanje poslovalnic znotraj določenega radija in ustvarjanje poslovalnic iz namizne aplikacije.
+
+2. **Custom Item Routes**
+   - Omogoča CRUD operacije za prilagojene izdelke.
+
+3. **Discount Card Routes**
+   - Omogoča CRUD operacije za popustne kartice.
+   - Vključuje pot za prikaz popustnih kartic uporabnika.
+
+4. **Item Routes**
+   - Omogoča CRUD operacije za izdelke.
+   - Vključuje poti za pridobivanje seznamov izdelkov, iskanje unikatnih izdelkov, iskanje izdelkov po EAN kodi, iskanje izdelkov po EAN kodi in prodajalcu, pridobivanje vseh izdelkov z določeno EAN kodo, izračun skupne cene, iskanje najcenejše cene, ustvarjanje izdelkov iz namizne aplikacije in posodabljanje izdelkov po ID-ju.
+
+5. **Item Discount Routes**
+   - Omogoča CRUD operacije za popuste na izdelke.
+
+6. **Seller Routes**
+   - Omogoča CRUD operacije za prodajalce.
+
+7. **Shopping List Routes**
+   - Omogoča CRUD operacije za sezname nakupov.
+   - Vključuje poti za pridobivanje seznamov nakupov uporabnika, prikaz grafikona prodajalcev, deljenje seznamov z drugimi uporabniki in odstranjevanje izdelkov iz seznamov.
+
+8. **User Routes**
+   - Omogoča CRUD operacije za uporabnike.
+   - Vključuje poti za prikaz profila uporabnika, odjavo, prijavo, prijavo kot administrator in ustvarjanje uporabnikov iz namizne aplikacije.
+
+Vsaka pot uporablja JWT žeton za preverjanje avtentikacije in avtorizacije.
+
+
+#### 2.3 Controllers
+
+1. itemController
+   - **list**
+     - Poišče in vrne vse izdelke.
+   
+   - **paged**
+     - Poišče in vrne izdelke na podlagi strani in velikosti strani.
+   
+   - **show**
+     - Poišče in vrne izdelek na podlagi ID-ja.
+   
+   - **create**
+     - Ustvari nov izdelek.
+   
+   - **update**
+     - Posodobi obstoječ izdelek.
+   
+   - **remove**
+     - Izbriše izdelek na podlagi ID-ja.
+   
+   - **getAllWithEan**
+     - Poišče in vrne vse izdelke z določenim EAN.
+   
+   - **findUnique**
+     - Poišče in vrne edinstvene izdelke na podlagi imena izdelka.
+   
+   - **findByEan**
+     - Poišče in vrne izdelek na podlagi EAN.
+   
+   - **findByEanAndSeller**
+     - Poišče in vrne izdelek na podlagi EAN in prodajalca.
+   
+   - **calculateTotalPrice**
+     - Izračuna skupno ceno za seznam izdelkov.
+   
+   - **findCheapestPrice**
+     - Poišče in vrne najcenejšo ceno za seznam izdelkov.
+   
+   - **createOrUpdateItems**
+     - Ustvari ali posodobi izdelke.
+   
+   - **mercatorDemo**
+     - Izvede demo za Mercator.
+   
+   - **updateById**
+     - Posodobi izdelek na podlagi ID-ja.
+   
+   - **createFromDesktopApp**
+     - Ustvari izdelek iz namizne aplikacije.
+
+2. itemDiscountController
+   - **list**
+     - Poišče in vrne vse popuste za izdelke.
+   
+   - **show**
+     - Poišče in vrne popust za izdelek na podlagi ID-ja.
+   
+   - **create**
+     - Ustvari nov popust za izdelek.
+   
+   - **update**
+     - Posodobi obstoječ popust za izdelek.
+   
+   - **remove**
+     - Izbriše popust za izdelek na podlagi ID-ja.
+
+3. sellerController
+   - **list**
+     - Poišče in vrne vse prodajalce.
+   
+   - **show**
+     - Poišče in vrne prodajalca na podlagi ID-ja.
+   
+   - **create**
+     - Ustvari novega prodajalca.
+   
+   - **update**
+     - Posodobi obstoječega prodajalca.
+   
+   - **remove**
+     - Izbriše prodajalca na podlagi ID-ja.
+
+4. shoppingListController
+   - **list**
+     - Poišče in vrne vse nakupovalne sezname.
+   
+   - **show**
+     - Poišče in vrne nakupovalni seznam na podlagi ID-ja.
+   
+   - **create**
+     - Ustvari nov nakupovalni seznam.
+   
+   - **update**
+     - Posodobi obstoječ nakupovalni seznam.
+   
+   - **remove**
+     - Izbriše nakupovalni seznam na podlagi ID-ja.
+   
+   - **myLists**
+     - Poišče in vrne vse nakupovalne sezname trenutno prijavljenega uporabnika.
+   
+   - **removeItems**
+     - Odstrani izdelke iz nakupovalnega seznama.
+   
+   - **sellerChart**
+     - Poišče in vrne graf prodajalcev za trenutno prijavljenega uporabnika.
+   
+   - **addSharedUser**
+     - Doda skupnega uporabnika nakupovalnemu seznamu.
+
+5. branchOfficeController
+   - **list**
+     - Poišče in vrne vse poslovalnice.
+   
+   - **paged**
+     - Poišče in vrne poslovalnice na podlagi strani in velikosti strani.
+   
+   - **mapList**
+     - Poišče in vrne vse poslovalnice.
+   
+   - **show**
+     - Poišče in vrne poslovalnico na podlagi ID-ja.
+   
+   - **create**
+     - Ustvari novo poslovalnico.
+   
+   - **update**
+     - Posodobi obstoječo poslovalnico.
+   
+   - **getOfficesWithinRadius**
+     - Poišče in vrne poslovalnice znotraj določenega radija.
+   
+   - **remove**
+     - Izbriše poslovalnico na podlagi ID-ja.
+   
+   - **createFromDesktopApp**
+     - Ustvari poslovalnico iz namizne aplikacije.
+
+6. customItemController
+   - **list**
+     - Poišče in vrne vse prilagojene izdelke.
+   
+   - **show**
+     - Poišče in vrne prilagojen izdelek na podlagi ID-ja.
+   
+   - **create**
+     - Ustvari nov prilagojen izdelek.
+   
+   - **update**
+     - Posodobi obstoječ prilagojen izdelek.
+   
+   - **remove**
+     - Izbriše prilagojen izdelek na podlagi ID-ja.
+
+7. discountCardController
+   - **list**
+     - Poišče in vrne vse popustne kartice.
+   
+   - **show**
+     - Poišče in vrne popustno kartico na podlagi ID-ja.
+   
+   - **create**
+     - Ustvari novo popustno kartico.
+   
+   - **update**
+     - Posodobi obstoječo popustno kartico.
+   
+   - **remove**
+     - Izbriše popustno kartico na podlagi ID-ja.
+   
+   - **showUserCards**
+     - Poišče in vrne vse popustne kartice, ki pripadajo trenutno prijavljenemu uporabniku.
+
+8. userController
+
+   - **list**
+     - Poišče in vrne vse uporabnike.
+
+   - **show**
+     - Poišče in vrne uporabnika na podlagi ID-ja.
+
+   - **create**
+     - Ustvari novega uporabnika. Uporablja Google reCAPTCHA za preverjanje.
+
+   - **update**
+     - Posodobi obstoječega uporabnika.
+
+   - **remove**
+     - Izbriše uporabnika na podlagi ID-ja. Prav tako izbriše vse popustne kartice, ki so povezane z uporabnikom.
+
+   - **login**
+     - Prijava uporabnika. Uporablja JWT token za avtentikacijo.
+
+   - **adminLogin**
+     - Prijava administratorja. Uporablja JWT token za avtentikacijo.
+
+   - **profile**
+     - Poišče in vrne profil trenutno prijavljenega uporabnika.
+
+   - **logout**
+     - Odjavi trenutno prijavljenega uporabnika.
+
+   - **createFromDesktopApp**
+     - Ustvari novega uporabnika iz namizne aplikacije.
