@@ -946,8 +946,65 @@ Vsaka pot uporablja JWT žeton za preverjanje avtentikacije in avtorizacije.
 
 # Ključni nameni uporabe
 
+Po obisku spletne strani in registracijo vanjo ima uporabnik na vrhu vrstico z vsemi moznimi fukncionalnostmi aplikacije.
+ 
+![image](https://github.com/UberCode-ProjektniPraktikum/Wiki/assets/148061777/ae7322c3-fe40-4cd4-8156-5a7e2704a3e3)
+
 Najpogostejši načini uporabe naše aplikacije
 
 1. #### Pregled poslovalnic trgovin na zemljevidu
+Pod zavihkom Map ima uporabnik pregled poslovalnic trgovin, v Sloveniji. Na desni strani je majhen meni, kjer lahko sortiras po željenih rezultatih torej lahko si izberes katere prodajalce želiš videti in če želiš da ti mapa prikaže samo odprte poslovalnice.
 
-Po obisku spletne strani in registracijo vanjo ima uporabnik možnost pregleda poslovalnic trgovin na zemljevidu.
+![image](https://github.com/UberCode-ProjektniPraktikum/Wiki/assets/148061777/2103eeaa-065d-4ec4-8d61-f6cf57949d20)
+
+2. #### Dodajanje prodajalca
+Pod zavihkom Seller je uporabiku z pravicami omogočeno dodajanje novih prodajalcel na primer če bi želeli didati Lidel bi napisali v polje za ime Lidel potem pa se telefonsko stevilko in email prodajalca ta dva sta opcijska in nista nujna za ustvarjanje objekta. Prav tako lahko spodaj med ze narejenimi prodajalci katerega izbriše ali spremeni. To je dovoljeno samo adminu oziroma uporabniku, ki ima te pravice.
+
+![image](https://github.com/UberCode-ProjektniPraktikum/Wiki/assets/148061777/f5cf65e5-0b86-44d8-8217-43a08ec3a2be)
+
+3. #### Dodajanje poslovalnice za prodajalca
+Pod zavihkom Branch Office lahko admin oziroma uporabnik z pravicami dodaja nove poslovalnice, to naredi tako da izpolni podan form in stisne gumb Save Branch Office. Ima možnost tudi brisanja in spreminjanja že naretih poslovalnic.
+
+![image](https://github.com/UberCode-ProjektniPraktikum/Wiki/assets/148061777/517b1688-b194-4835-957a-de929df7be1a)
+
+4. #### Dodajanje izdelka
+Uporabnik z pravicami oziroma admin ima tudi možnost dodajanja izdelka v podatkovno bazo to stori tako da gre na zavihek Item, kjer izpolni form za izdelek in klikne gumb Save Item
+
+![image](https://github.com/UberCode-ProjektniPraktikum/Wiki/assets/148061777/0cfe4e95-2b1a-49cd-9b15-eda6a223247f)
+
+Prav tako je posebej še en zavihek Discount Item, kjer lahko dodaja izdelek z popustom, postopek je enak kot pri navadnem izdelku vendar še more uporabik, torej admin dodati velikost popusta.
+
+![image](https://github.com/UberCode-ProjektniPraktikum/Wiki/assets/148061777/b51badcd-edc2-4123-98bc-c03369c0c794)
+
+
+5. #### Dodajanje kartice za popuste
+Vsak uporabnik, ki ima kartico za trgovino lahko na spletni strani to kartico doda, da se mu bodo pri računanju končne cene nakupa upoštevali popusti.
+To stori tako da vpiše ime kartice (kako jo hoče imeti poimenovano), nato označi če kartica ima številko, in na koncu med prodajalci, ki so v aplikaciji izbere tistega kateremu kartica pripada.
+
+![image](https://github.com/UberCode-ProjektniPraktikum/Wiki/assets/148061777/a3e0d1c2-d9d3-4441-bd49-c4e9e1f2ce29)
+
+6. #### Ustvarjanje novega nakupovalnega listka in deljenje listka z drugimi uporabniki.
+Na zavihku Create List uporabnik ustvari nov nakupovalni listek, temu izbere ime in klike gumb Add.
+
+![image](https://github.com/UberCode-ProjektniPraktikum/Wiki/assets/148061777/46bbee4a-6146-4f68-8c27-73889c35123f)
+
+Na zavihku My Lists ima uporabnik pregled nad vsemi nakupovalnimi listki, če je uporabnik bil tisti, ki je listek ustvaril ima možnost da ga tudi zbriše in da doda uporabnike z katerimi želi listek deliti, to stori tako da v polje napiše ime uporabnika in klikne gumb Deli.
+
+![image](https://github.com/UberCode-ProjektniPraktikum/Wiki/assets/148061777/c49a206a-c605-4ec1-9f99-ffc61c16d326)
+
+7. #### Dodajanje Izdelkov na nakupovalni listek
+Najprej mora uporabnik med njegovimi listki izbrati enega na katerega želi dodati nov izedel, to stori tako da stisne na ime listka. Nakupovalni listki so na zavihku My Lists, ki je opisan v 6. točki. Potem uporabnik v poizvedbeno polje mapiše ime izdelka, ki si ga želi najti in med vrnjenemi rezultati izbere tistega, ki si ga želi.
+
+![image](https://github.com/UberCode-ProjektniPraktikum/Wiki/assets/148061777/1a5ff46c-ec33-474c-a607-fcdbc2a7f2fc)
+
+Potem, ko je izdelek dodan se prikaže spodaj na listi. Uporabnik lahko izbere količino za izdelek, koliko jih želi kupiti. Potem klikne gumb Save in njegove spremembe se bojo zabeležile in shranile v podatkovno bazo.
+
+![image](https://github.com/UberCode-ProjektniPraktikum/Wiki/assets/148061777/b126e146-27e1-4e4e-98f2-ae824338d60c)
+
+Ko uporabnik želi nakup izvest, klikne gumb Cheapest Store in aplikaciju mu bo spodaj vrnila vse trgovine z izbranimi izdelki, če jih te vsebujejo.
+Zraven bo pri vsaki trgovini napisana cena nakupa na podlagi katere se uporabnik odloči, kam bo šel nakup izvest.
+
+![image](https://github.com/UberCode-ProjektniPraktikum/Wiki/assets/148061777/7d1aa60e-3391-4efa-975c-7a7380d63569)
+
+
+
