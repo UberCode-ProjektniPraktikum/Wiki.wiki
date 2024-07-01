@@ -943,3 +943,5 @@ Vsaka pot uporablja JWT žeton za preverjanje avtentikacije in avtorizacije.
 
    - **createFromDesktopApp**
      - Ustvari novega uporabnika iz namizne aplikacije.
+
+# Ključni nameni uporabe
