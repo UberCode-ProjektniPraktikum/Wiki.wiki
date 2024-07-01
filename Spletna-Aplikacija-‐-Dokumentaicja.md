@@ -1005,6 +1005,3 @@ Ko uporabnik želi nakup izvest, klikne gumb Cheapest Store in aplikaciju mu bo 
 Zraven bo pri vsaki trgovini napisana cena nakupa na podlagi katere se uporabnik odloči, kam bo šel nakup izvest.
 
 ![image](https://github.com/UberCode-ProjektniPraktikum/Wiki/assets/148061777/7d1aa60e-3391-4efa-975c-7a7380d63569)
-
-
-
