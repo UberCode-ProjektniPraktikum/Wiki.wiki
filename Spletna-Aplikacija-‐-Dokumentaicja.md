@@ -945,3 +945,9 @@ Vsaka pot uporablja JWT žeton za preverjanje avtentikacije in avtorizacije.
      - Ustvari novega uporabnika iz namizne aplikacije.
 
 # Ključni nameni uporabe
+
+Najpogostejši načini uporabe naše aplikacije
+
+1. #### Pregled poslovalnic trgovin na zemljevidu
+
+Po obisku spletne strani in registracijo vanjo ima uporabnik možnost pregleda poslovalnic trgovin na zemljevidu.
