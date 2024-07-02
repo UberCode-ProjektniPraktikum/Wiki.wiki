@@ -16,30 +16,30 @@ Aplikacija je namenjena za širok spekter uporabnikov, vključno z administrator
 
 ## 2. Opis rešitve
 
-Spletna aplikacija je razdeljena na back end in front end. Back end skrbi za obdelavo in upravljanje s podatki, medtem ko front end zagotavlja uporabniški vmesnik za interakcijo z aplikacijo. 
+Spletna aplikacija je razdeljena na zaledni del in čelni del. Zaledni del skrbi za obdelavo in upravljanje s podatki, medtem ko čelni del zagotavlja uporabniški vmesnik za interakcijo z aplikacijo. 
 
-### Back End
+### Zaledni del
 
-Back end aplikacije vsebuje logiko za obdelavo podatkov in upravljanje z njimi. Glavne komponente vključujejo:
+Zaledni del aplikacije vsebuje logiko za obdelavo podatkov in upravljanje z njimi. Glavne komponente vključujejo:
 
-- **Routers (Usmerjevalniki)**: Definirajo poti (endpoints), preko katerih se front end aplikacija povezuje z back endom. Usmerjajo zahteve na ustrezne kontrolerje.
+- **Routers (Usmerjevalniki)**: Definirajo poti (endpoints), preko katerih se čelni del aplikacija povezuje z Zalednim delom. Usmerjajo zahteve na ustrezne kontrolerje.
 - **Models (Modeli)**: Opredeljujejo strukturo podatkov in shemo za shranjevanje v podatkovno bazo ali drugo shrambo podatkov.
 - **Controllers (Kontrolerji)**: Vsebujejo poslovno logiko aplikacije. Obdelujejo zahteve od usmerjevalnikov, komunicirajo z modeli za dostop do podatkov in vračajo ustrezne odgovore.
 
-### Front End
+### Čelni del
 
-Front end aplikacije je razvit v Reactu, JavaScript knjižnici za gradnjo uporabniških vmesnikov. Vključuje naslednje komponente:
+Čelni del aplikacije je razvit v Reactu, JavaScript knjižnici za gradnjo uporabniških vmesnikov. Vključuje naslednje komponente:
 
 - **Komponente Reacta**: Definirajo delčke uporabniškega vmesnika, kot so gumbi, obrazci, seznami itd.
 - **HTML**: Struktura strani, generirana dinamično s pomočjo React komponent.
 - **CSS**: Stilizacija komponent, ki določa izgled in postavitev elementov na strani.
-- **JavaScript**: Omogoča dinamično interakcijo z uporabnikom in komunikacijo z back endom preko API klicev.
+- **JavaScript**: Omogoča dinamično interakcijo z uporabnikom in komunikacijo z zalednim delom preko API klicev.
 
-React omogoča dinamično interakcijo z uporabnikom in posodabljanje vsebine brez potrebe po polnem ponovnem nalaganju strani. Komunicira z back endom preko API klicev, da pridobi in pošlje podatke, ki jih prikaže uporabniku.
+React omogoča dinamično interakcijo z uporabnikom in posodabljanje vsebine brez potrebe po polnem ponovnem nalaganju strani. Komunicira z zalednim delom preko API klicev, da pridobi in pošlje podatke, ki jih prikaže uporabniku.
 
 ## 3. Funkcionalne zahteve projekta
 
-### 1. Front End
+### 1. Čelni del
 
 #### 1.1. **AddBranchOffice.js:**
 
@@ -676,7 +676,7 @@ Datoteka **index.css** vsebuje globalne stile za celotno aplikacijo. Stili, defi
 ##### Uporaba
 Stili v datoteki `index.css` se uporabljajo po vsej aplikaciji za zagotavljanje enotnega oblikovanja in izgleda. Če želite spremeniti globalne stile, lahko to storite v tej datoteki.
 
-### 2. Backend
+### 2. Zaledni del
 
 #### 2.1 Modeli
 
